@@ -1,0 +1,2467 @@
+<!DOCTYPE html>
+<html lang="ko"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNDMzMDI3NzE4MTY5NzA4MzM2MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJmZDU1OTQyM2Q3NjUxZjA0ODFhMTBiYzIyYmQxNzkzMi10b2VpYy1wYXJ0NS1tYXN0ZXItdjEwLTMuaHRtbC02MjAifSwiZXhwIjoxNzk2NjM4NzEyLCJpYXQiOjE3OTY2MzUxMTIsImFsZyI6IlJTMjU2In0.I5dF4wld6fvtWtq9JrSgPfRLbF-5-3cgzjy0-OUXD97vMA40B_hySf7f-_kK4AMgsY8sbLpDcm52w1NLEN7FnMnRM40F8Refo-FLn9RUUf-5SXAkYJ97-7nj7Bm_Lwl6VWy0TTBTJXSMx8SD381-TuIppyIxuJfadoh_yDTARDjstqAqs1Gi855aG82Bbng24mWlWcA8zO3MnK2zE8PJuvaLEmq5lrnA9z_-YnN0qTtHGfOAqhxeaZkKP2WLWQ9-NnC9txksKh61o74CDDtP1bfmjvyGOUhEh8mJmGW9ZuPXOm0Itraezd5VuqjrpUoKt1_pfiTHB9-NbZkPTG1JbA","fd559423d7651f0481a10bc22bd17932-toeic-part5-master-v10-3.html-620")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#3b5bdb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="mobile-web-app-capable" content="yes">
+<title>TOEIC Part 5 마스터 v10.3 Final</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--card2:#f8fafc;--tx:#0f172a;--sub:#475569;--mut:#94a3b8;--bd:#e2e8f0;--pri:#3b5bdb;--pris:#edf2ff;--grn:#12b886;--grns:#e6fcf5;--red:#fa5252;--reds:#fff5f5;--amb:#f59f00;--ambs:#fff9db;--pur:#7950f2;--purs:#f3f0ff;--sh:0 4px 16px rgba(15,23,42,.06);--r:16px;--st:env(safe-area-inset-top,0px);--sb:env(safe-area-inset-bottom,0px)}
+[data-theme="dark"]{--bg:#0b1120;--card:#131c31;--card2:#1a2642;--tx:#f1f5f9;--sub:#cbd5e1;--mut:#64748b;--bd:#24324d;--pri:#5c7cfa;--pris:rgba(92,124,250,.16);--grn:#20c997;--grns:rgba(32,201,151,.15);--red:#ff6b6b;--reds:rgba(255,107,107,.16);--amb:#fcc419;--ambs:rgba(252,196,25,.16);--pur:#9775fa;--purs:rgba(151,117,250,.16);--sh:0 6px 24px rgba(0,0,0,.35)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif;line-height:1.5;min-height:100vh;overscroll-behavior-y:contain}
+button,input,select{font-family:inherit;color:inherit}
+button{cursor:pointer;border:none;background:none}
+.topbar{position:sticky;top:0;z-index:40;background:var(--card);border-bottom:1px solid var(--bd);padding:calc(10px + var(--st)) 14px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.brand{display:flex;align-items:center;gap:7px;min-width:0}
+.vpill{background:linear-gradient(135deg,var(--pri),var(--pur));color:#fff;font-weight:800;font-size:11px;padding:3px 8px;border-radius:999px;white-space:nowrap;flex-shrink:0}
+.btitle{font-weight:800;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.schip{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--card2);border:1px solid var(--bd);color:var(--sub);white-space:nowrap;flex-shrink:0}
+.schip.ok{background:var(--grns);color:var(--grn);border-color:transparent}
+.ibtn{padding:6px 10px;border-radius:10px;font-size:12px;font-weight:700;background:var(--card2);border:1px solid var(--bd);color:var(--tx);display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+.ibtn:active{transform:scale(.96)}
+.wrap{max-width:820px;margin:0 auto;padding:14px 14px calc(92px + var(--sb))}
+.bnav{position:fixed;bottom:0;left:0;right:0;z-index:50;background:var(--card);border-top:1px solid var(--bd);padding:6px 6px calc(6px + var(--sb));display:grid;grid-template-columns:repeat(5,1fr);gap:4px;box-shadow:0 -4px 18px rgba(15,23,42,.06)}
+.nbtn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 2px;border-radius:12px;font-size:11px;font-weight:700;color:var(--mut);position:relative}
+.nbtn .ico{font-size:18px;line-height:1.1}
+.nbtn.active{color:var(--pri);background:var(--pris)}
+.nbdg{position:absolute;top:3px;right:12%;background:var(--red);color:#fff;font-size:9px;font-weight:800;min-width:16px;height:16px;line-height:16px;border-radius:999px;padding:0 4px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:var(--r);padding:15px;margin-bottom:13px;box-shadow:var(--sh)}
+.ctit{font-size:16px;font-weight:800;margin:0 0 6px;display:flex;align-items:center;gap:6px}
+.csub{font-size:12.5px;color:var(--sub);margin:0 0 11px}
+.row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.bet{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+@media(max-width:520px){.g4{grid-template-columns:repeat(2,1fr)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:11px 15px;border-radius:12px;font-weight:800;font-size:14px;transition:transform .12s,opacity .15s}
+.btn:active{transform:scale(.97)}.btn:disabled{opacity:.45;cursor:not-allowed}
+.bp{background:var(--pri);color:#fff}.bg{background:var(--grn);color:#fff}.br{background:var(--red);color:#fff}
+.ba{background:var(--amb);color:#111}.bu{background:var(--pur);color:#fff}.bs{background:var(--pris);color:var(--pri)}
+.bo{background:var(--card2);color:var(--tx);border:1px solid var(--bd)}
+.sm{padding:7px 11px;font-size:12px;border-radius:9px}.full{width:100%}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;border-radius:999px;font-size:11.5px;font-weight:700;background:var(--card2);border:1px solid var(--bd);color:var(--sub)}
+.pill.b{background:var(--pris);color:var(--pri);border-color:transparent}
+.pill.g{background:var(--grns);color:var(--grn);border-color:transparent}
+.pill.r{background:var(--reds);color:var(--red);border-color:transparent}
+.pill.a{background:var(--ambs);color:#b45309;border-color:transparent}
+[data-theme="dark"] .pill.a{color:var(--amb)}
+.pill.u{background:var(--purs);color:var(--pur);border-color:transparent}
+.sw-w{display:inline-flex;align-items:center;gap:8px;cursor:pointer;user-select:none;font-size:12.5px;font-weight:700}
+.sw{width:40px;height:22px;border-radius:999px;background:var(--bd);position:relative;transition:.2s;flex-shrink:0}
+.sw::after{content:"";position:absolute;top:2.5px;left:2.5px;width:17px;height:17px;border-radius:50%;background:#fff;transition:.2s;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.sw.on{background:var(--pri)}.sw.on::after{transform:translateX(18px)}
+.seg{display:flex;background:var(--card2);border:1px solid var(--bd);border-radius:12px;padding:4px;gap:4px}
+.seg button{flex:1;padding:8px 6px;border-radius:9px;font-size:12.5px;font-weight:800;color:var(--sub)}
+.seg button.active{background:var(--card);color:var(--pri);box-shadow:0 2px 6px rgba(0,0,0,.06)}
+.cscr{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.cscr::-webkit-scrollbar{display:none}
+.chip{padding:6px 11px;border-radius:999px;font-size:12px;font-weight:700;background:var(--card2);border:1px solid var(--bd);color:var(--sub);white-space:nowrap;flex-shrink:0}
+.chip.active{background:var(--pri);color:#fff;border-color:var(--pri)}
+.qtm{font-variant-numeric:tabular-nums;font-weight:800;font-size:14px;color:var(--pri)}.qtm.w{color:var(--red)}
+.sbox{background:var(--card2);border:1.5px solid var(--bd);border-radius:14px;padding:17px 15px;margin-bottom:13px;font-size:17.5px;line-height:1.75;font-weight:600;position:relative}
+.sbox.ba{border-color:var(--pur);cursor:pointer}
+.bslot{display:inline-block;min-width:68px;text-align:center;border-bottom:3px solid var(--pri);color:var(--pri);font-weight:800;padding:0 5px;margin:0 2px}
+.bw{filter:blur(6px);opacity:.42;transition:filter .25s,opacity .25s;user-select:none}
+.swd{background:var(--purs);color:var(--tx);border-radius:6px;padding:1px 4px;font-weight:800}
+.bbar{margin-top:9px;background:var(--bd);height:6px;border-radius:999px;overflow:hidden}
+.bfill{height:100%;background:linear-gradient(90deg,var(--pur),var(--pri));transition:width .1s linear}
+.bcap{margin-top:5px;font-size:11.5px;font-weight:700;color:var(--pur);display:flex;justify-content:space-between;gap:6px}
+.olist{display:flex;flex-direction:column;gap:8px;margin-bottom:13px}
+.orow{display:flex;align-items:stretch;gap:7px}
+.obtn{flex:1;text-align:left;padding:12px 13px;border-radius:13px;background:var(--card);border:1.5px solid var(--bd);display:flex;align-items:center;gap:11px;font-size:15.5px;font-weight:700;transition:.14s}
+.obtn:hover{border-color:var(--pri)}
+.olet{width:27px;height:27px;border-radius:8px;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:var(--card2);color:var(--sub);font-weight:800;font-size:13px}
+.obtn.sel{border-color:var(--pri);background:var(--pris)}.obtn.sel .olet{background:var(--pri);color:#fff}
+.obtn.ok{border-color:var(--grn);background:var(--grns)}.obtn.ok .olet{background:var(--grn);color:#fff}
+.obtn.no{border-color:var(--red);background:var(--reds)}.obtn.no .olet{background:var(--red);color:#fff}
+.obtn.st{opacity:.42;text-decoration:line-through}
+.ebtn{width:38px;border-radius:12px;border:1.5px solid var(--bd);background:var(--card2);color:var(--mut);font-weight:800;font-size:14px;flex-shrink:0}
+.ebtn.on{background:var(--reds);border-color:var(--red);color:var(--red)}
+.expw{margin-top:13px;display:flex;flex-direction:column;gap:11px}
+.exps{padding:10px 13px;border-radius:12px;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.exps.fast{background:var(--grns);color:var(--grn)}.exps.slow{background:var(--ambs);color:#b45309}[data-theme="dark"] .exps.slow{color:var(--amb)}.exps.miss{background:var(--reds);color:var(--red)}
+.b3s{background:linear-gradient(135deg,var(--pris),var(--purs));border:1.5px solid rgba(59,91,219,.25);border-radius:14px;padding:13px}
+.b3s h4{margin:0 0 7px;font-size:13.5px;font-weight:900;color:var(--pri)}
+.rln{font-size:13px;margin:4px 0;line-height:1.55}
+.bch{background:var(--card2);border:1px solid var(--bd);border-radius:14px;padding:13px}
+.lrow{display:flex;gap:5px;flex-wrap:wrap;margin:7px 0 10px;font-size:11px;font-weight:700}
+.leg{padding:2px 6px;border-radius:6px}
+.lS{background:rgba(59,130,246,.14);color:#2563eb;border-bottom:2px solid #2563eb}.lV{background:rgba(239,68,68,.14);color:#dc2626;border-bottom:2px solid #dc2626}
+.lO{background:rgba(16,185,129,.14);color:#059669;border-bottom:2px solid #059669}.lC{background:rgba(245,158,11,.22);color:#b45309;border-bottom:2px solid #ea580c}
+[data-theme="dark"] .lS{color:#60a5fa}[data-theme="dark"] .lV{color:#f87171}[data-theme="dark"] .lO{color:#34d399}[data-theme="dark"] .lC{color:#fbbf24}
+.cflw{display:flex;flex-wrap:wrap;gap:7px 5px;align-items:flex-start}
+.cchp{display:inline-flex;flex-direction:column;align-items:flex-start;padding:5px 8px;border-radius:10px;background:var(--card);border:1px solid var(--bd);cursor:pointer;text-align:left;max-width:100%}
+.cchp:active{transform:scale(.97)}
+.ctop{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.ctag{font-size:9.5px;font-weight:900;padding:1px 5px;border-radius:5px}
+.cen{font-size:14.5px;font-weight:700;line-height:1.35}.cko{font-size:11.5px;color:var(--sub);margin-top:2px;font-weight:600}
+.rS{border-bottom:3px solid #3b82f6}.rS .ctag{background:#dbeafe;color:#1d4ed8}
+.rV{border-bottom:3px solid #ef4444}.rV .ctag{background:#fee2e2;color:#b91c1c}
+.rO,.rC{border-bottom:3px solid #10b981}.rO .ctag,.rC .ctag{background:#d1fae5;color:#047857}
+.rCLUE{background:var(--ambs);border-color:rgba(234,88,12,.45);border-bottom:3px solid #ea580c}.rCLUE .ctag{background:#ffedd5;color:#c2410c}
+.rMOD{border-bottom:2px dashed var(--mut)}.rMOD .ctag{background:var(--card2);color:var(--sub)}
+.cbmk{color:var(--pri);text-decoration:underline;text-underline-offset:3px}
+.bopt{display:flex;flex-direction:column;gap:6px}
+.oei{padding:9px 11px;border-radius:11px;background:var(--card2);border:1px solid var(--bd)}
+.oei.ans{background:var(--grns);border-color:var(--grn)}.oei.wp{background:var(--reds);border-color:var(--red)}
+.oeh{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-weight:800;font-size:13.5px}
+.ptag{font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:6px;background:var(--card);border:1px solid var(--bd);color:var(--pri)}
+.rtxt{font-size:12px;color:var(--sub);margin-top:3px;line-height:1.45}
+.bcol{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;padding:11px 13px;border-radius:12px;background:var(--card2);border:1.5px dashed var(--pri)}
+.rar{position:relative;min-height:280px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.rcd{width:100%;max-width:440px;min-height:210px;background:var(--card);border:2px solid var(--bd);border-radius:20px;padding:20px 16px;text-align:center;box-shadow:var(--sh);display:flex;flex-direction:column;justify-content:center;align-items:center;user-select:none;touch-action:none;transition:transform .12s,border-color .15s}
+.rcd.tl{border-color:var(--pri);background:var(--pris)}.rcd.tr{border-color:var(--pur);background:var(--purs)}
+.rpr{font-size:24px;font-weight:900;margin:8px 0;letter-spacing:-.3px}.rsb{font-size:13.5px;color:var(--sub);font-weight:700}
+.rbar{width:100%;max-width:440px;height:8px;background:var(--bd);border-radius:999px;overflow:hidden;margin-bottom:13px}
+.rfil{height:100%;background:linear-gradient(90deg,var(--grn),var(--amb),var(--red));transition:width .05s linear}
+.rchs{display:grid;grid-template-columns:1fr 1fr;gap:11px;width:100%;max-width:440px;margin-top:13px}
+.rcb{padding:15px 10px;border-radius:14px;font-size:14.5px;font-weight:900;border:2px solid var(--bd);background:var(--card)}
+.rcb.L{border-color:var(--pri);color:var(--pri)}.rcb.R{border-color:var(--pur);color:var(--pur)}.rcb:active{transform:scale(.96)}
+.rcit{padding:9px 11px;border-radius:10px;background:var(--card2);border:1px solid var(--bd);margin-bottom:6px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.rndc{padding:13px;border-radius:14px;background:var(--card2);border:1.5px solid var(--bd);margin-bottom:10px}
+.rndc.pass{border-color:var(--grn)}
+.pbg{position:fixed;inset:0;z-index:90;background:rgba(15,23,42,.38);display:none;align-items:flex-end;justify-content:center;padding:14px}
+.pbg.show{display:flex}@media(min-width:640px){.pbg{align-items:center}}
+.cpup{width:100%;max-width:480px;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:17px;box-shadow:0 16px 40px rgba(0,0,0,.28);max-height:80vh;overflow-y:auto}
+.wgrd{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.wpl{padding:4px 8px;border-radius:8px;background:var(--card2);border:1px solid var(--bd);font-size:12px;font-weight:700}.wpl span{color:var(--pri);margin-left:4px;font-weight:600}
+.pov{position:fixed;inset:0;z-index:80;background:rgba(15,23,42,.88);display:none;align-items:center;justify-content:center;padding:20px}.pov.show{display:flex}
+.pbox{background:var(--card);border-radius:20px;padding:26px 22px;text-align:center;max-width:340px;width:100%}
+.afp{position:fixed;top:calc(56px + var(--st));right:12px;z-index:70;background:var(--pri);color:#fff;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:800;box-shadow:0 6px 18px rgba(59,91,219,.35);display:none;align-items:center;gap:8px}.afp.show{display:flex}
+.tst{position:fixed;bottom:calc(74px + var(--sb));left:50%;transform:translateX(-50%);z-index:95;background:#0f172a;color:#fff;padding:10px 15px;border-radius:14px;font-size:12.5px;font-weight:700;box-shadow:0 8px 26px rgba(0,0,0,.3);display:none;align-items:center;gap:10px;max-width:92vw}.tst.show{display:flex}
+.tact{background:var(--grn);color:#fff;padding:5px 10px;border-radius:8px;font-size:11.5px;font-weight:800;white-space:nowrap}
+.inp,.sel{width:100%;padding:10px 12px;border-radius:11px;border:1.5px solid var(--bd);background:var(--card2);font-size:13.5px;font-weight:600;outline:none}
+.inp:focus,.sel:focus{border-color:var(--pri)}
+.dcon{margin-top:10px;padding:11px;border-radius:12px;background:#0f172a;color:#e2e8f0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11.5px;line-height:1.5;max-height:200px;overflow-y:auto;border:1px solid #1e293b}
+.dcon .ln{margin:2px 0;word-break:break-word}.dcon .ok{color:#34d399;font-weight:700}.dcon .skip{color:#fbbf24}.dcon .err{color:#f87171;font-weight:700}.dcon .info{color:#93c5fd}
+.mbox{margin-top:11px;padding:11px;border-radius:12px;background:var(--card2);border:1px solid var(--bd);display:flex;flex-direction:column;gap:8px}
+.ptrk{width:100%;height:9px;border-radius:999px;background:var(--bd);overflow:hidden}
+.pfil{height:100%;border-radius:999px;background:var(--pri);transition:width .25s}
+.kpi{background:var(--card2);border:1px solid var(--bd);border-radius:13px;padding:11px;text-align:center}
+.kval{font-size:19px;font-weight:900;color:var(--pri)}.klbl{font-size:11px;color:var(--sub);font-weight:700;margin-top:2px}
+.twrp{overflow-x:auto}
+table.dtbl{width:100%;border-collapse:collapse;font-size:12px}
+table.dtbl th,table.dtbl td{padding:8px 6px;border-bottom:1px solid var(--bd);text-align:left;white-space:nowrap}
+table.dtbl th{color:var(--sub);font-weight:800;background:var(--card2)}
+.hidden{display:none!important}
+.bko{filter:blur(6px);cursor:pointer;transition:.15s;user-select:none}.bko.rev{filter:none}
+.dal{padding:11px 13px;border-radius:12px;font-size:12.5px;line-height:1.5;margin-top:10px;word-break:break-word}
+.dal.err{background:var(--reds);color:var(--red);border:1px solid rgba(250,82,82,.3)}
+.dal.ok{background:var(--grns);color:var(--grn);border:1px solid rgba(18,184,134,.3)}
+.dal.info{background:var(--pris);color:var(--pri);border:1px solid rgba(59,91,219,.25)}
+.qbar{position:sticky;bottom:calc(64px + var(--sb));z-index:30;background:var(--card);border:1px solid var(--bd);border-radius:15px;padding:9px;display:flex;gap:7px;box-shadow:var(--sh);margin-top:11px}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="vpill">v10.3 Final</span>
+    <span class="btitle">TOEIC Part 5 마스터</span>
+    <span id="offlineBadge" class="schip">💾 DB</span>
+  </div>
+  <div class="row" style="flex-shrink:0">
+    <button type="button" class="ibtn" id="btnFS">⛶ 전체</button>
+    <button type="button" class="ibtn" id="btnTh">🌙</button>
+  </div>
+</header>
+<div id="aiPill" class="afp"><span id="aiPillTx">🤖 AI 생성 중...</span></div>
+<main id="app" class="wrap"><div class="card" style="text-align:center;padding:30px 14px"><div style="font-size:26px">⚡</div><div style="font-weight:800;margin-top:6px">v10.3 Final 로딩 중...</div></div></main>
+<nav class="bnav" id="bnav">
+  <button type="button" class="nbtn" data-t="quiz"><span class="ico">🎯</span><span>실전</span></button>
+  <button type="button" class="nbtn" data-t="reflex"><span class="ico">⚡</span><span>반사</span></button>
+  <button type="button" class="nbtn" data-t="srs"><span class="ico">🧠</span><span>복습</span><span id="srsBdg" class="nbdg hidden">0</span></button>
+  <button type="button" class="nbtn" data-t="diag"><span class="ico">📊</span><span>진단</span></button>
+  <button type="button" class="nbtn active" data-t="factory"><span class="ico">🏭</span><span>AI·설정</span></button>
+</nav>
+<div id="cBg" class="pbg"><div id="cPop" class="cpup"></div></div>
+<div id="pOv" class="pov"><div class="pbox"><div style="font-size:36px;margin-bottom:6px">⏸️</div><h3 style="margin:0 0 6px">일시정지됨</h3><p class="csub" style="margin-bottom:16px">타이머가 멈췄습니다. 준비되면 바로 이어서 푸세요.</p><button type="button" class="btn bp full" id="btnResP">▶ 계속 풀기</button></div></div>
+<div id="tst" class="tst"><span id="tstM">홈 화면에 추가하면 전체화면 앱으로 열립니다.</span><button type="button" id="tstA" class="tact hidden"></button></div>
+<script>
+(()=>{
+'use strict';
+
+// ===== 1. 10 ETS CATEGORIES & ULTRA-COMPACT BUILT-IN DATA (30Q + 50 REFLEX CARDS) =====
+const CATEGORIES=[
+  {id:'pos',name:'품사 자리',short:'품사',g:true},
+  {id:'verb',name:'동사·태·수일치',short:'동사·태',g:true},
+  {id:'prep_conj',name:'전치사·접속사·부사',short:'전접부',g:true},
+  {id:'pronoun',name:'대명사·관계사',short:'대명사',g:true},
+  {id:'participle',name:'분사·준동사',short:'분사·준동사',g:true},
+  {id:'modifier',name:'비교·수량·특수구문',short:'비교·수량',g:true},
+  {id:'collocation',name:'숙어·콜로케이션',short:'콜로케이션',g:true},
+  {id:'vocab_n',name:'명사 어휘',short:'명사어휘',g:false},
+  {id:'vocab_v',name:'동사 어휘',short:'동사어휘',g:false},
+  {id:'vocab_adj',name:'형용사·부사 어휘',short:'형·부어휘',g:false}
+];
+const CMAP=Object.fromEntries(CATEGORIES.map(c=>[c.id,c]));
+
+// Tuple: [id,cat,sentence,[A..D],[posA..D],[meanA..D],[reaA..D],ansIdx,quickRule,approach,tip,trapType,[colEn,colKo],[[text,ko,role,tip,isBlank]]]
+const Q_RAW=[
+  ['q01','pos','The marketing division requires _____ approval from the regional director before launching any campaign.',
+    ['write','written','writer','writing'],['동사','형용사/p.p.','명사','명사/분사'],['쓰다','서면의','작성자','글쓰기'],
+    ['동사원형은 명사 수식 불가','정답: 명사 approval 수식(서면 승인 written approval)','사람 명사는 문맥 부적합','writing approval은 비관용 표현'],1,
+    '명사(approval) 앞 → 서면 승인은 무조건 written approval!','1) write 파생어 확인 → 2) 뒤 명사 approval 포착 → 3) written 2초 컷',
+    'written approval/notice/consent는 파트5 최빈출 조합.','분사 형용사 vs 명사',['written approval','서면 승인'],
+    [['The marketing division','마케팅 부서는','S','단수 주어',0],['requires','요구한다','V','타동사',0],['written','서면의','CLUE','명사 앞 과거분사 형용사',1],['approval','승인을','O','목적어',0],['from the regional director before launching any campaign.','지역 이사로부터 캠페인 시작 전에','MOD','전치사구',0]]],
+  ['q02','pos','All laboratory technicians must follow the revised safety protocols _____ during equipment inspections.',
+    ['strict','strictly','strictness','stricter'],['형용사','부사','명사','비교급'],['엄격한','엄격하게','엄격함','더 엄격한'],
+    ['형용사는 동사 follow 수식 불가','정답: 완전절(S+V+O) 뒤 동사 수식 부사 자리','목적어 protocols와 명사 중복 불가','비교 대상 없고 동사 수식 불가'],1,
+    '완전한 문장(S+V+O) 끝 → 동사 수식 부사 strictly(-ly)!','1) strict 파생어 확인 → 2) must follow~protocols 완전절 → 3) 부사 strictly',
+    '동사+목적어 뒤 전치사구 앞은 99% 부사 자리입니다.','형용사 vs 부사 혼동',['follow protocols strictly','규정을 엄격히 따르다'],
+    [['All laboratory technicians','모든 연구실 기술자는','S','복수 주어',0],['must follow','따라야 한다','V','조동사+원형',0],['the revised safety protocols','개정된 안전 규정을','O','완전한 목적어',0],['strictly','엄격하게','CLUE','동사 수식 부사',1],['during equipment inspections.','장비 점검 동안에','MOD','during+기간명사',0]]],
+  ['q03','pos','Due to the rapid _____ of our logistics network, delivery times have dropped by thirty percent.',
+    ['expand','expanding','expansion','expansive'],['동사','동명사','명사','형용사'],['확장하다','확장하는','확장','광범위한'],
+    ['관사+형용사 뒤 동사원형 불가','전치사 of 앞은 순수 명사 우선','정답: the+형용사(rapid)+[명사]+of 공식','형용사 뒤 꾸밀 명사 없음'],2,
+    'the + 형용사(rapid) + [____] + of → 1초 만에 명사 expansion!','1) 앞 rapid(형용사)+뒤 of(전치사) 확인 → 2) 순수 명사 expansion 선택',
+    '형용사 뒤·of 앞 빈칸은 동명사보다 순수 명사(-tion/-ment)가 정답.','동명사 vs 순수명사',['rapid expansion of','~의 빠른 확장'],
+    [['Due to','~ 때문에','MOD','전치사구',0],['the rapid','빠른','CLUE','관사+형용사 뒤 명사 자리',0],['expansion','확장','CLUE','순수 명사(-sion)',1],['of our logistics network,','우리 물류망의','MOD','전치사 of 수식',0],['delivery times have dropped by thirty percent.','배송 시간이 30% 줄었다','V','현재완료+차이 by',0]]],
+
+  ['q04','verb','A comprehensive list of approved travel vendors _____ posted on the employee intranet yesterday afternoon.',
+    ['is','are','was','were'],['단수현재','복수현재','단수과거','복수과거'],['~이다(단)','~이다(복)','~였다(단)','~였다(복)'],
+    ['과거 단서 yesterday와 시제 불일치','수일치·시제 모두 불일치','정답: 단수 주어 A list + 과거 yesterday → was','복수 vendors는 of 수식어 함정'],2,
+    'A list(단수 주어) + yesterday(과거) → 단수 과거 was!','1) of~vendors 괄호 삭제 → 2) 단수 주어 list 확정 → 3) yesterday 보고 was',
+    'A of B 주어에서 B(복수명사) 바로 뒤 동사는 수일치 함정 1순위.','수일치 함정',['be posted on the intranet','사내망에 게시되다'],
+    [['A comprehensive list','포괄적 목록이','S','진짜 단수 주어',0],['of approved travel vendors','승인된 출장 거래처의','MOD','수일치 제외 전치사구',0],['was','~되었다','CLUE','단수 list+과거 yesterday',1],['posted on the employee intranet','사내망에 게시된','V','과거 수동태',0],['yesterday afternoon.','어제 오후에','CLUE','과거 시제 단서',0]]],
+  ['q05','verb','The final architectural blueprints must _____ by the municipal safety board prior to construction.',
+    ['approve','approving','be approved','have approved'],['능동원형','현재분사','수동태','능동완료'],['승인하다','승인하는','승인되다','승인해 왔다'],
+    ['목적어 없고 사물 주어라 능동 불가','조동사 must 뒤 -ing 불가','정답: must+사물 주어+뒤 by(목적어 없음) → 수동태','목적어 없는 능동 완료 불가'],2,
+    '조동사 must + 뒤 by ~(목적어 없음) → 3초 만에 수동태 be approved!','1) must 뒤 동사원형 확인 → 2) 목적어 없이 by 등장 → 3) be approved',
+    '타동사 빈칸 뒤 명사 목적어 없이 전치사가 오면 95% 수동태.','능동 vs 수동태',['prior to construction','공사 이전에'],
+    [['The final architectural blueprints','최종 건축 설계도는','S','사물 주어(수동 대상)',0],['must','~해야 한다','V','조동사',0],['be approved','승인되어야 한다','CLUE','목적어 없음+by → 수동태',1],['by the municipal safety board','시 안전위원회에 의해','CLUE','수동태 단서 by',0],['prior to construction.','공사 이전에','MOD','prior to+명사',0]]],
+  ['q06','verb','By the time the quarterly audit concludes next Friday, the accounting team _____ all expense vouchers.',
+    ['reviews','reviewed','will have reviewed','has reviewed'],['현재','과거','미래완료','현재완료'],['검토한다','검토했다','검토 마쳤을 것이다','검토해 왔다'],
+    ['미래 완료 기준점(next Friday)과 부적합','미래 시점에 과거시제 불가','정답: By the time+현재(미래 대용) → 주절 미래완료','현재완료는 미래 시점과 결합 불가'],2,
+    'By the time + 현재시제(next Friday) → 주절은 무조건 will have p.p.!','1) 문두 By the time~next Friday 포착 → 2) will have reviewed 2초 컷',
+    '시간 부사절 현재시제가 미래를 대신하고 주절에 will have p.p. 호응.','시제 일치 오류',['by the time + S + V','~할 때쯤에는'],
+    [['By the time','~할 때쯤에는','CLUE','미래완료 시그널',0],['the quarterly audit concludes next Friday,','분기 감사가 다음 금요일 끝날 때쯤,','MOD','시간절 현재=미래 대용',0],['the accounting team','회계팀은','S','주절 주어',0],['will have reviewed','검토를 마쳤을 것이다','CLUE','미래완료 공식',1],['all expense vouchers.','모든 경비 증빙서류를','O','목적어',0]]],
+
+  ['q07','prep_conj','_____ the severe winter storm disrupted regional freight routes, all priority parcels arrived on schedule.',
+    ['Despite','Although','Because of','However'],['전치사','접속사','전치사구','접속부사'],['~에도 불구하고','비록 ~지만','~ 때문에','하지만'],
+    ['전치사 Despite는 주어+동사 절 연결 불가','정답: 뒤 동사(disrupted) 절 + 역접 문맥 → 접속사 Although','전치사구라 절 불가','접속부사는 두 절 직접 연결 불가'],1,
+    '빈칸 뒤 동사(disrupted) 확인 → 보기 중 유일한 접속사 Although!','1) 전접부 보기 확인 → 2) 뒤 동사 disrupted 체크 → 3) Although 3초 컷',
+    '전접부는 해석보다 빈칸 뒤 동사 유무부터 확인하세요.','전치사 vs 접속사 혼동',['arrive on schedule','예정대로 도착하다'],
+    [['Although','비록 ~지만','CLUE','주어+동사 절 연결 접속사',1],['the severe winter storm','겨울 폭풍이','S','부사절 주어',0],['disrupted regional freight routes,','화물 노선을 방해했지만,','V','동사 존재(절의 증거)',0],['all priority parcels','모든 우선 소포는','S','주절 주어',0],['arrived on schedule.','예정대로 도착했다','V','on schedule',0]]],
+  ['q08','prep_conj','The outdoor charity concert was relocated to the convention hall _____ the unexpected afternoon rainfall.',
+    ['because','due to','even though','whereas'],['접속사','전치사구','접속사','접속사'],['~ 때문에','~ 때문에','비록 ~라도','반면에'],
+    ['접속사라 주어+동사 절 필요','정답: 동사 없는 명사구(rainfall) + 원인 → 전치사구 due to','접속사라 명사구 단독 불가','접속사라 명사구 단독 불가'],1,
+    '빈칸 뒤 동사 없는 명사구(rainfall) → 유일한 전치사 due to!','1) 뒤 unexpected afternoon rainfall(동사 없음) → 2) due to 2초 컷',
+    'due to / owing to / because of / on account of = 원인 전치사구.','전치사 vs 접속사 혼동',['due to rainfall','강우 때문에'],
+    [['The outdoor charity concert','야외 자선 콘서트는','S','주어',0],['was relocated to the convention hall','컨벤션 홀로 옮겨졌다','V','과거 수동태',0],['due to','~ 때문에','CLUE','명사구 받는 원인 전치사구',1],['the unexpected afternoon rainfall.','예상치 못한 오후 비','CLUE','동사 없는 순수 명사구',0]]],
+  ['q09','prep_conj','The annual software license will expire on March 31; _____, users should back up all archived project files beforehand.',
+    ['therefore','although','while','despite'],['접속부사','접속사','접속사','전치사'],['그러므로','비록 ~지만','~하는 동안','~에도 불구하고'],
+    ['정답: 세미콜론(;) + [____] + 콤마(,) 접속부사 전용 자리 → therefore','접속사는 ; ____, 단독 불가','접속사는 ; ____, 불가','전치사는 절 연결 불가'],0,
+    '세미콜론(;) + [____] + 콤마(,) → 1초 만에 접속부사 therefore!','1) 구두점 ; ____, 포착 → 2) 유일한 접속부사 therefore 선택',
+    '; however, / ; therefore, / ; otherwise, 는 2초 보너스 문제입니다.','접속부사 자리 혼동',['back up archived files','보관 파일을 백업하다'],
+    [['The annual software license will expire on March 31;','연간 라이선스가 3월 31일 만료된다;','S','첫 절 마무리(;)',0],['therefore,','그러므로,','CLUE','; + 접속부사 + , 전용 자리',1],['users should back up','사용자는 백업해야 한다','V','두 번째 절',0],['all archived project files beforehand.','모든 보관 파일을 미리','O','beforehand(미리)',0]]],
+
+  ['q10','pronoun','Ms. Takahashi insisted on reviewing the translated legal contract _____ before signing the final agreement.',
+    ['she','her','hers','herself'],['주격','소유/목적격','소유대명사','재귀대명사'],['그녀는','그녀의/를','그녀의 것','직접, 스스로'],
+    ['주격은 문장 중간 수식 불가','목적어 contract와 중복 불가','소유대명사 문맥 부적합','정답: 완전절(S+V+O) 뒤 주어 강조(직접) 재귀대명사'],3,
+    '완전한 구조(reviewing~contract) 뒤 대명사 → 강조 재귀대명사 herself!','1) 대명사 격 확인 → 2) 목적어까지 완전함 → 3) 재귀대명사 herself',
+    '완전한 문장 끝이나 주어 바로 뒤 강조 용법은 재귀대명사(-self).','대명사 격 오류',['insist on + -ing','~을 고집하다'],
+    [['Ms. Takahashi','다카하시 씨는','S','여성 단수 주어',0],['insisted on reviewing','검토하겠다고 고집했다','V','insist on+-ing',0],['the translated legal contract','번역된 법률 계약서를','O','완전한 목적어',0],['herself','직접','CLUE','완전절 뒤 강조 재귀대명사',1],['before signing the final agreement.','최종 합의서 서명 전에','MOD','before+-ing',0]]],
+  ['q11','pronoun','The logistics vendor failed to meet the delivery deadline, _____ caused a two-day halt on the assembly line.',
+    ['that','what','which','who'],['관계대명사','관계대명사','계속적 관계사','사람 관계사'],['(콤마 뒤 불가)','~하는 것','그리고 그것은','(사람)'],
+    ['콤마(,) 뒤 계속적 용법에 that 절대 불가!','what은 콤마 뒤 계속적 용법 불가','정답: 콤마 뒤 앞절 전체 받는 계속적 which','사물/앞절이라 사람 who 불가'],2,
+    '콤마(,) + [____] + 동사(caused) → that 절대 불가! 무조건 which!','1) 앞 콤마+뒤 동사 caused 확인 → 2) that/what 소거 → 3) which',
+    ', that은 토익 대표 오답 함정. 콤마 뒤 사물·앞절 전체 = which.','관계대명사 격 오류',['meet the delivery deadline','배송 마감일을 맞추다'],
+    [['The logistics vendor','물류 업체는','S','주어',0],['failed to meet the delivery deadline,','배송 마감을 못 맞췄고,','V','fail to V + 콤마',0],['which','그리고 그것은','CLUE','콤마 뒤 앞절 전체 받는 which',1],['caused a two-day halt on the assembly line.','조립 라인 이틀 중단을 초래했다','V','단수 취급 동사',0]]],
+  ['q12','pronoun','Any employee _____ department requires additional storage space should submit a request form to Facilities Management.',
+    ['who','whom','whose','which'],['주격','목적격','소유격','사물'],['~하는','~를','~의','(사물)'],
+    ['뒤에 이미 주어(department) 있어 주격 불가','목적어 누락이 아닌 명사 수식 자리','정답: 선행사+[whose]+무관사 명사(department)+동사','사람 선행사에 which 불가'],2,
+    '선행사(employee) + [____] + 무관사 명사(department) + 동사 → whose!','1) 뒤 department requires 확인 → 2) 관사 없는 명사 앞 → 3) whose',
+    '관계사 빈칸 뒤 무관사 단수 가산명사가 나오면 100% 소유격 whose.','관계대명사 격 오류',['submit a request form','요청서를 제출하다'],
+    [['Any employee','어떠한 직원이라도','S','선행사',0],['whose','그 직원의','CLUE','무관사 명사 앞 소유격 관계사',1],['department requires additional storage space','부서가 추가 저장 공간을 필요로 하는','CLUE','whose+명사+동사',0],['should submit a request form to Facilities Management.','시설관리팀에 요청서를 제출해야 한다','V','주절 본동사',0]]],
+
+  ['q13','participle','All receipts _____ to the travel reimbursement form must clearly show the transaction date and total amount.',
+    ['attach','attaching','attached','attachment'],['동사원형','현재분사','과거분사','명사'],['첨부하다','첨부하는','첨부된','첨부파일'],
+    ['본동사 must show가 있어 동사 불가','목적어 없이 전치사 to가 와 능동 -ing 불가','정답: 수동 관계 + 뒤 전치사 to → 과거분사 attached','명사 attachment 수식 불가'],2,
+    '본동사(must show) 존재 + 명사 뒤 + 전치사 to(목적어 없음) → attached!','1) 본동사 must show 확인 → 2) 뒤 목적어 없이 to → 3) 수동 p.p.',
+    '명사 뒤 분사 빈칸 바로 뒤에 전치사가 오면 95% 과거분사(-ed).','분사 ing/ed 구분',['be attached to ~','~에 첨부되다'],
+    [['All receipts','모든 영수증은','S','주어',0],['attached','첨부된','CLUE','목적어 없음+to → p.p. 수식',1],['to the travel reimbursement form','출장비 환급 양식에','MOD','전치사구',0],['must clearly show the transaction date and total amount.','거래일과 총액을 명확히 보여줘야 한다','V','본동사+목적어',0]]],
+  ['q14','participle','To reduce office printing costs, the operations manager recommended _____ all internal newsletters digitally.',
+    ['distribute','to distribute','distributing','distribution'],['동사원형','to부정사','동명사','명사'],['배포하다','배포하기 위해','배포하는 것','배포'],
+    ['recommended 뒤 동사원형 불가','recommend는 to부정사 아닌 동명사(-ing) 전용','정답: recommend+-ing+목적어(newsletters)','순수 명사는 뒤 목적어 명사를 못 받음'],2,
+    'recommend + 동명사(-ing) + 목적어(newsletters) → distributing!','1) 앞 recommended + 뒤 목적어 확인 → 2) 동명사 distributing 3초 컷',
+    'recommend/suggest/consider/avoid/postpone/discontinue + -ing 암기!','to부정사 vs 동명사',['recommend + -ing','~할 것을 권장하다'],
+    [['To reduce office printing costs,','인쇄비를 줄이기 위해,','MOD','목적 to부정사',0],['the operations manager','운영 관리자는','S','주어',0],['recommended','권장했다','CLUE','동명사 전용 동사',0],['distributing','배포하는 것을','CLUE','목적어 수반 동명사',1],['all internal newsletters digitally.','모든 사내 소식지를 디지털로','O','목적어',0]]],
+  ['q15','participle','_____ with the rapid turnaround time of the repair service, several corporate clients renewed their maintenance contracts.',
+    ['Satisfy','Satisfying','Satisfied','Satisfaction'],['동사원형','현재분사','과거분사','명사'],['만족시키다','만족스러운','만족한','만족'],
+    ['접속사 없이 명령문+주절 불가','사람 주어(clients)가 느끼는 감정이라 -ing 불가','정답: (Being) Satisfied with 분사구문 — 사람 주어 호응','명사 단독 분사구문 불가'],2,
+    '문두 분사구문 + with + 주절 주어(사람 clients) → Satisfied!','1) 뒤 with + 사람 주어 clients 확인 → 2) be satisfied with 축약',
+    '감정분사: 사람이 느끼면 -ed(satisfied/pleased), 사물이 유발하면 -ing.','분사 ing/ed 구분',['be satisfied with ~','~에 만족하다'],
+    [['Satisfied','만족하여','CLUE','사람 주어+with → p.p.',1],['with the rapid turnaround time of the repair service,','수리 서비스의 빠른 처리 시간에,','MOD','전치사구(with 단서)',0],['several corporate clients','여러 기업 고객이','S','감정 주체(사람)',0],['renewed their maintenance contracts.','유지보수 계약을 갱신했다','V','동사+목적어',0]]],
+
+  ['q16','modifier','The upgraded battery pack delivers _____ more power than the previous model while weighing significantly less.',
+    ['very','much','so','too'],['원급강조','비교급강조','원급강조','원급강조'],['매우','훨씬(비교급)','그렇게','너무'],
+    ['very는 원급만 수식(비교급 앞 절대 불가)','정답: 비교급 강조 5대장 much/even/far/still/a lot','so는 비교급 수식 불가','too는 비교급 수식 불가'],1,
+    '비교급(more~than) 앞 빈칸 → very 함정 탈락! 무조건 much!','1) 뒤 more~than 포착 → 2) very/so/too 소거 → 3) much 2초 컷',
+    '비교급 강조 5대장(much, even, far, still, a lot) 외 very는 오답 1순위.','비교·수량 호응',['much more ~ than','~보다 훨씬 더 많은'],
+    [['The upgraded battery pack','업그레이드 배터리 팩은','S','주어',0],['delivers','제공한다','V','동사',0],['much','훨씬','CLUE','비교급 강조 부사',1],['more power than the previous model','이전 모델보다 더 많은 전력을','CLUE','비교급 단서',0],['while weighing significantly less.','무게는 훨씬 덜 나가면서','MOD','분사구문',0]]],
+  ['q17','modifier','Because the auditorium seats only 120 guests, _____ attendees are advised to register online as early as possible.',
+    ['every','each','all','another'],['단수수량','단수수량','복수/불가산','단수수량'],['모든(+단수)','각각(+단수)','모든(+복수)','또다른(+단수)'],
+    ['every 뒤에는 단수 가산명사만 가능','each 뒤에는 단수 가산명사만 가능','정답: 복수명사(attendees)+복수동사(are) 호응 all','another 뒤에는 단수 가산명사만 가능'],2,
+    '뒤 복수명사(attendees)+복수동사(are) → 단수 전용 3개 소거 → all!','1) 뒤 attendees(-s 복수) 확인 → 2) every/each/another 소거 → 3) all',
+    '수량사 문제는 뒤 명사에 -s가 붙었는지만 봐도 절반이 2초 컷.','비교·수량 호응',['as early as possible','가능한 한 일찍'],
+    [['Because the auditorium seats only 120 guests,','강당이 120명만 수용하므로,','MOD','이유 부사절',0],['all','모든','CLUE','복수명사 수식 수량사',1],['attendees','참석자들은','CLUE','복수명사(-s)',0],['are advised to register online as early as possible.','가능한 한 일찍 온라인 등록이 권고된다','V','복수 수동태',0]]],
+  ['q18','modifier','Should any technical difficulties _____ during the live webinar, please contact the IT help desk immediately.',
+    ['arise','arises','arose','arising'],['동사원형','단수현재','과거동사','현재분사'],['발생하다','발생한다','발생했다','발생하는'],
+    ['정답: 가정법 미래 도치 Should+S+동사원형(If 생략 도치)','조동사 Should 뒤 반드시 동사원형','조동사 뒤 과거형 불가','조동사 뒤 -ing 불가'],0,
+    '문두 Should + 주어 + [____] → 가정법 도치! 무조건 동사원형 arise!','1) 문두 Should + 끝 마침표(.) 확인 → 2) If 생략 도치 → 3) arise',
+    '문두 Should + 마침표(.) = 만약 ~한다면 도치, 뒤 동사는 무조건 원형.','도치·특수구문',['Should + S + V원형','만약 S가 ~한다면'],
+    [['Should','만약 ~한다면','CLUE','If 생략 도치 조동사',0],['any technical difficulties','기술적 문제가','S','도치된 주어',0],['arise','발생하다','CLUE','Should 뒤 동사원형',1],['during the live webinar,','실시간 웨비나 중,','MOD','기간 전치사구',0],['please contact the IT help desk immediately.','IT 헬프 데스크에 즉시 연락하세요','V','명령문',0]]],
+
+  ['q19','collocation','All exported medical devices must be labeled in _____ with European Union safety directives.',
+    ['accordance','reference','addition','exchange'],['명사','명사','명사','명사'],['일치, 준수','참조','추가','교환'],
+    ['정답: in accordance with ~(~에 따라) 토익 최빈출 숙어','in reference to(to 결합)','in addition to(to 결합)','in exchange for(for 결합)'],0,
+    'in [____] with + 규정(directives) → 1초 만에 in accordance with!','1) 앞 in + 뒤 with 포착 → 2) to/for 짝꿍 3개 소거 → 3) accordance',
+    'in accordance/compliance with(with) vs in addition/reference to(to)!','콜로케이션 미숙',['in accordance with','~에 따라, ~을 준수하여'],
+    [['All exported medical devices','모든 수출 의료기기는','S','주어',0],['must be labeled','라벨이 부착되어야 한다','V','수동태',0],['in accordance with','~에 따라(준수하여)','CLUE','with 결합 고정 숙어',1],['European Union safety directives.','유럽연합 안전 지침에','O','목적어',0]]],
+  ['q20','collocation','Full-time employees who have completed their probationary period are eligible _____ subsidized commuter passes.',
+    ['to','for','at','with'],['전치사/toV','전치사','전치사','전치사'],['~하기 위해','~에 대한','~에서','~와 함께'],
+    ['eligible to 뒤에는 동사원형이 와야 함','정답: be eligible for + 명사(~에 대한 자격이 있다)','eligible at 비문','eligible with 비문'],1,
+    'eligible + [____] + 명사구(passes) → 명사 앞은 for, 동사원형 앞은 to!','1) 앞 eligible 확인 → 2) 뒤 passes(명사구) → 3) for 2초 컷',
+    'be eligible for + 명사 vs be eligible to + V원형 최빈출 짝꿍!','콜로케이션 미숙',['be eligible for + 명사','~에 대한 자격이 있다'],
+    [['Full-time employees who have completed their probationary period','수습 기간을 마친 정규직 직원은','S','주어+관계절',0],['are eligible','자격이 있다','CLUE','for+명사 / to+V원형',0],['for','~에 대한','CLUE','뒤 명사구 passes → for',1],['subsidized commuter passes.','보조금 지원 통근 패스에','O','명사구 목적어',0]]],
+  ['q21','collocation','Internal security audits are conducted on a regular _____ to protect sensitive client records from unauthorized access.',
+    ['basis','manner','level','degree'],['명사','명사','명사','명사'],['기준, 주기','방식','수준','정도'],
+    ['정답: on a regular basis(정기적으로) 토익 초빈출 표현','manner는 전치사 in과 결합(in a ~ manner)','level은 정기적 의미와 불일치','degree는 전치사 to와 결합'],0,
+    'on a regular [____] → 고민 0초, on a regular basis(정기적으로)!','1) on a regular _____ 포착 → 2) 고정 짝꿍 basis 즉시 선택',
+    'on a regular/daily/monthly basis vs in a timely manner 전치사 비교!','콜로케이션 미숙',['on a regular basis','정기적으로'],
+    [['Internal security audits','내부 보안 감사는','S','주어',0],['are conducted','실시된다','V','수동태',0],['on a regular basis','정기적으로','CLUE','on a ~ basis 고정 표현',1],['to protect sensitive client records from unauthorized access.','무단 접근으로부터 민감한 고객 기록을 보호하기 위해','MOD','목적 to부정사',0]]],
+
+  ['q22','vocab_n','The city council approved a generous tax _____ to attract clean-energy manufacturers to the industrial park.',
+    ['incentive','ingredient','inspection','interruption'],['명사','명사','명사','명사'],['장려책, 혜택','재료, 성분','점검','중단, 방해'],
+    ['정답: 기업 유치용 세제 혜택(tax incentive)','식품·제품 원재료','안전·품질 점검','업무 중단/방해'],0,
+    'tax [____] + attract manufacturers(기업 유치) → tax incentive!','1) 앞 tax + 뒤 attract manufacturers 연결 → incentive 선택',
+    'tax incentive(세제 혜택), financial incentive(장려금) 단골 명사!','문맥 어휘 함정',['tax incentive','세제 혜택, 장려책'],
+    [['The city council','시의회는','S','주어',0],['approved','승인했다','V','동사',0],['a generous tax incentive','후한 세제 혜택을','CLUE','기업 유치용 tax incentive',1],['to attract clean-energy manufacturers to the industrial park.','친환경 제조사를 산업 단지로 유치하기 위해','MOD','목적 to부정사',0]]],
+  ['q23','vocab_n','Before finalizing the vendor contract, our legal counsel raised a serious _____ regarding the liability clause.',
+    ['concern','compliment','convenience','currency'],['명사','명사','명사','명사'],['우려, 걱정','칭찬','편의','통화, 화폐'],
+    ['정답: raise a concern(우려를 제기하다) 최빈출 동사+명사 짝꿍','serious와 칭찬은 문맥 충돌','편의는 raise와 부자연스러움','화폐는 책임 조항과 무관'],0,
+    'raise a serious [____] regarding ~ → raise 짝꿍 concern!','1) 동사 raised + serious 확인 → 2) raise a concern 즉시 선택',
+    'raise a concern / question / issue / objection 4종 세트 암기!','문맥 어휘 함정',['raise a serious concern','심각한 우려를 제기하다'],
+    [['Before finalizing the vendor contract,','거래처 계약 마무리 전에,','MOD','시간 전치사구',0],['our legal counsel','법률 고문은','S','counsel=법률 고문',0],['raised','제기했다','CLUE','concern 짝꿍 동사',0],['a serious concern','심각한 우려를','CLUE','raise a concern',1],['regarding the liability clause.','책임 조항과 관련해','MOD','regarding=~에 관해',0]]],
+  ['q24','vocab_n','Passengers seeking a seat upgrade must pay the fare difference prior to boarding, subject to seat _____.',
+    ['availability','authority','attendance','assembly'],['명사','명사','명사','명사'],['이용 가능 여부','권한','출석','조립'],
+    ['정답: subject to seat availability(좌석 이용 가능 여부에 따라)','권한은 조건과 무관','참석은 문맥 부적합','조립은 문맥 부적합'],0,
+    'subject to seat [____] → 항공·예약 단골 subject to availability!','1) 앞 subject to seat 확인 → 2) availability 3초 컷',
+    'subject to availability(재고/좌석에 따라) / approval(승인 조건부) / change!','문맥 어휘 함정',['subject to availability','이용 가능 여부에 따라'],
+    [['Passengers seeking a seat upgrade','좌석 업그레이드를 원하는 승객은','S','주어+분사수식',0],['must pay the fare difference prior to boarding,','탑승 전 운임 차액을 내야 하며,','V','동사+목적어',0],['subject to seat','좌석 ~에 따라','CLUE','조건 표현 subject to',0],['availability.','이용 가능 여부','CLUE','subject to availability',1]]],
+
+  ['q25','vocab_v','The automated inventory system was installed to _____ order processing and minimize manual data entry errors.',
+    ['streamline','speculate','subscribe','surrender'],['타동사','자동사','자동사','동사'],['효율화하다','추측하다','구독하다','포기하다'],
+    ['정답: 자동화 시스템으로 주문 처리를 효율화하다(streamline)','자동사+문맥 부적합','전치사 to 결합 자동사','문맥 반대'],0,
+    'automated system + order processing(주문 처리) → streamline!','1) order processing + minimize errors 확인 → 2) streamline 선택',
+    'streamline operations/workflow/procedures 파트5 최애 타동사!','문맥 어휘 함정',['streamline processing','처리를 효율화하다'],
+    [['The automated inventory system','자동화 재고 시스템은','S','주어',0],['was installed','설치되었다','V','수동태',0],['to streamline','효율화하기 위해','CLUE','절차 간소화 streamline',1],['order processing and minimize manual data entry errors.','주문 처리를, 그리고 수동 입력 오류를 최소화하기 위해','O','병렬 목적어',0]]],
+  ['q26','vocab_v','The municipal government plans to _____ two million dollars toward modernizing the city’s public transit terminals.',
+    ['allocate','accumulate','apologize','associate'],['타동사','타동사','자동사','타동사'],['배정하다','축적하다','사과하다','연관 짓다'],
+    ['정답: 예산($2M)을 특정 사업(toward ~)에 배정하다(allocate)','축적하다는 toward 목적 사업과 어색','자동사(for/to 결합)','associate A with B 구조'],0,
+    '[____] + 금액($2M) + toward(사업) → 예산 배정 allocate!','1) two million dollars + toward 확인 → 2) allocate 선택',
+    'allocate funds/budget/resources to(toward/for) 재무 지문 단골!','문맥 어휘 함정',['allocate funds toward ~','~에 자금을 배정하다'],
+    [['The municipal government','시 정부는','S','주어',0],['plans to allocate','배정할 계획이다','CLUE','예산 배정 allocate',1],['two million dollars','200만 달러를','O','금액 목적어',0],['toward modernizing the city’s public transit terminals.','대중교통 터미널 현대화에','MOD','toward+동명사',0]]],
+  ['q27','vocab_v','All laboratory suppliers must _____ strictly with international environmental standards to retain their vendor certification.',
+    ['comply','obey','follow','observe'],['자동사(+with)','타동사','타동사','타동사'],['준수하다','복종하다','따르다','준수하다'],
+    ['정답: 뒤 전치사 with와 결합해 준수하다를 만드는 자동사 comply','타동사라 with 없이 목적어 바로 취함','타동사라 with 불가','타동사라 with 불가'],0,
+    '4개 다 준수하다 뜻 → 빈칸 뒤 with 확인 → 자동사 comply with!','1) 유의어 4개 함정 포착 → 2) 뒤 with 확인 → 3) comply 2초 컷',
+    'comply with = abide by = adhere to (자동사+전치사) vs follow/obey!','자/타동사 전치사 함정',['comply with standards','기준을 준수하다'],
+    [['All laboratory suppliers','모든 연구실 공급업체는','S','주어',0],['must comply','준수해야 한다','CLUE','with 필수 자동사',1],['strictly with','엄격하게 (~을)','CLUE','결정 단서 with',0],['international environmental standards to retain their vendor certification.','공급업체 인증 유지를 위해 국제 환경 기준을','O','전치사 목적어',0]]],
+
+  ['q28','vocab_adj','Attendance at Friday’s cybersecurity briefing is _____ for all employees who handle confidential client accounts.',
+    ['mandatory','marginal','mutual','modest'],['형용사','형용사','형용사','형용사'],['의무적인','미미한','상호 간의','적당한'],
+    ['정답: 기밀 고객 담당자의 보안 교육 참석은 의무적인(mandatory)','미미한은 문맥 부적합','상호의는 동의·이익과 결합','적당한은 증가·가격과 결합'],0,
+    '기밀 고객(confidential) 담당자 보안 브리핑 참석 → mandatory!','1) Attendance at cybersecurity briefing is _____ → 2) mandatory',
+    'mandatory = compulsory = obligatory ↔ optional / voluntary!','문맥 어휘 함정',['attendance is mandatory','참석이 의무적이다'],
+    [['Attendance at Friday’s cybersecurity briefing','금요일 보안 브리핑 참석은','S','주어',0],['is mandatory','의무적이다','CLUE','보안·기밀 문맥 핵심어',1],['for all employees who handle confidential client accounts.','기밀 고객 계정을 다루는 모든 직원에게','MOD','대상 전치사구',0]]],
+  ['q29','vocab_adj','The architectural firm’s proposal was selected primarily because it offered a _____ cheaper timeline than competing bids.',
+    ['considerably','consecutively','conversely','cautiously'],['부사','부사','부사','부사'],['상당히','연속적으로','반대로','조심스럽게'],
+    ['정답: 비교급(cheaper) 앞 정도 강조 부사 considerably(상당히)','연속적으로는 기간·횟수(3년 연속)','반대로는 문장 연결 부사','조심스럽게는 행동 수식'],0,
+    '비교급(cheaper) 바로 앞 정도 강조 부사 → 상당히 considerably!','1) 뒤 비교급 cheaper 포착 → 2) 정도 부사 considerably 선택',
+    'considerably / significantly / substantially + 비교급 최빈출!','문맥 어휘 함정',['considerably cheaper','상당히 더 저렴한'],
+    [['The architectural firm’s proposal was selected primarily because','건축 회사 제안서가 주로 선정된 이유는','S','주절+이유접속사',0],['it offered a','그것이 제공했기에','V','부사절 주어+동사',0],['considerably','상당히','CLUE','비교급 cheaper 강조 부사',1],['cheaper timeline than competing bids.','경쟁 입찰보다 더 저렴한 일정을','O','비교급 목적어',0]]],
+  ['q30','vocab_adj','Due to ongoing highway resurfacing, commuters should expect _____ delays along the northern expressway through Friday.',
+    ['intermittent','internal','intact','identical'],['형용사','형용사','형용사','형용사'],['간헐적인','내부의','손상 없는','동일한'],
+    ['정답: 도로 재포장 공사로 인한 간헐적인(intermittent) 지연','회사 내부에 사용','배송 물품이 온전한 상태','동일한은 지연 수식 부적합'],0,
+    '도로 재포장(resurfacing) + delays(지연) → intermittent delays!','1) 명사 delays 수식 형용사 확인 → 2) 교통 장애 단골 intermittent',
+    'intermittent delays / rain / interruptions 850+ 고득점 필수어!','문맥 어휘 함정',['intermittent delays','간헐적인 지연'],
+    [['Due to ongoing highway resurfacing,','진행 중인 도로 재포장 때문에,','MOD','원인 전치사구',0],['commuters should expect','통근자는 예상해야 한다','S','주어+동사',0],['intermittent','간헐적인','CLUE','지연·중단 수식 고득점어',1],['delays along the northern expressway through Friday.','금요일까지 북부 고속도로의 지연을','O','through=~까지 계속',0]]]
+];
+
+const BUILTIN_Q=Q_RAW.map(r=>({
+  id:r[0],cat:r[1],isGrammar:CMAP[r[1]].g,sentence:r[2],
+  options:{A:r[3][0],B:r[3][1],C:r[3][2],D:r[3][3]},
+  optPos:{A:r[4][0],B:r[4][1],C:r[4][2],D:r[4][3]},
+  optMeanings:{A:r[5][0],B:r[5][1],C:r[5][2],D:r[5][3]},
+  optReasons:{A:r[6][0],B:r[6][1],C:r[6][2],D:r[6][3]},
+  answer:['A','B','C','D'][r[7]],quickRule:r[8],approach:r[9],tip:r[10],trapType:r[11],
+  collocation:{phrase:r[12][0],meaning:r[12][1]},
+  chunks:r[13].map(c=>({text:c[0],ko:c[1],role:c[2],tip:c[3],isBlank:!!c[4]}))
+}));
+
+// Built-in 50 Reflex Cards: 5 per EACH of ALL 10 ETS Categories [id,cat,prompt,sub,left,right,'L'|'R',explain]
+const R_RAW=[
+  // 1. pos (5)
+  ['r01','pos','the rapid _____ of','관사+형용사+___+of','명사 (expansion)','동명사 (expanding)','L','전치사 of 앞 형용사 뒤는 순수 명사 우선!'],
+  ['r02','pos','follow protocols _____','S+V+O 완전절 뒤','형용사 (strict)','부사 (strictly)','R','완전한 절 뒤 동사 수식은 부사(-ly)!'],
+  ['r03','pos','remain _____','2형식 remain 뒤 보어','형용사 (available)','부사 (availably)','L','be/become/remain/seem 뒤 주격보어는 형용사!'],
+  ['r04','pos','keep records _____','5형식 keep+O+보어','형용사 (confidential)','부사 (confidentially)','L','keep/make/find+O+형용사 보어!'],
+  ['r05','pos','_____ high demand','형용사(high) 앞 수식','부사 (exceptionally)','형용사 (exceptional)','L','형용사를 꾸미는 자리는 부사(-ly)!'],
+  // 2. verb (5)
+  ['r06','verb','A list of vendors _____','A of B 수일치','단수동사 (was)','복수동사 (were)','L','of 전치사구 제거! 진짜 주어는 단수 A list'],
+  ['r07','verb','Each of the staff _____','Each of + 복수명사','단수동사 (is)','복수동사 (are)','L','Each/Every one/One of+복수명사 = 단수동사!'],
+  ['r08','verb','must _____ by the board','조동사 + 뒤 by(목적어X)','능동 (approve)','수동 (be approved)','R','목적어 없이 by/전치사 오면 수동태!'],
+  ['r09','verb','Since 2020, sales _____','Since + 과거 시점','과거 (grew)','현재완료 (have grown)','R','Since+과거 시점 → 주절 현재완료 공식!'],
+  ['r10','verb','recommend that he _____','권고동사+that절 당위','원형 (attend)','단수 (attends)','L','recommend/suggest/demand+that+S+(should)+V원형!'],
+  // 3. prep_conj (5)
+  ['r11','prep_conj','despite','~에도 불구하고','전치사 (+명사)','접속사 (+S+V)','L','despite = in spite of (뒤 명사구, of 금지!)'],
+  ['r12','prep_conj','although','비록 ~이지만','전치사 (+명사)','접속사 (+S+V)','R','although = though = even though (양보 접속사)'],
+  ['r13','prep_conj','during vs while','뒤에 주어+동사(S+V) 있음','during (전치사)','while (접속사)','R','during+명사 / while+S+V!'],
+  ['r14','prep_conj','; _____, S + V','세미콜론과 콤마 사이','접속사 (although)','접속부사 (therefore)','R','; however/therefore/otherwise, 는 접속부사 전용!'],
+  ['r15','prep_conj','provided that','만약 ~라면 (=if)','전치사 (+명사)','접속사 (+S+V)','R','provided (that) = providing (that) = 조건 접속사'],
+  // 4. pronoun (5)
+  ['r16','pronoun','reviewed it _____','완전절 끝 강조(직접)','목적격 (her)','재귀대명사 (herself)','R','완전절 끝 직접/스스로 강조 = 재귀대명사!'],
+  ['r17','pronoun',', _____ caused a delay','콤마(,) 뒤 계속적 용법','that','which','R','콤마(,) 뒤에는 that 절대 불가! 무조건 which'],
+  ['r18','pronoun','staff _____ badges expired','선행사+___+무관사명사+V','who','whose','R','관사 없는 명사가 바로 이어지면 소유격 whose!'],
+  ['r19','pronoun','_____ offers faster speed','명사 없이 단독 주어','소유격 (our)','소유대명사 (ours)','R','명사 없이 단독 주어는 소유대명사(ours)!'],
+  ['r20','pronoun','_____ wins gets a bonus','동사 2개 + 주격 명사절','Anyone','Whoever','R','접속사+주어 동시 수행 = 복합관계사 Whoever!'],
+  // 5. participle (5)
+  ['r21','participle','receipts _____ to the form','명사 뒤+전치사 to(목적어X)','현재분사 (attaching)','과거분사 (attached)','R','명사 뒤 분사+전치사(목적어X) = 수동 p.p.!'],
+  ['r22','participle','customers _____ to apply','명사 뒤+to부정사 목적어','현재분사 (wishing)','과거분사 (wished)','L','능동 의미+목적어(to apply) 동반 = -ing!'],
+  ['r23','participle','recommend _____ digitally','동명사 전용 타동사','to distribute','distributing','R','recommend/suggest/consider/avoid + -ing!'],
+  ['r24','participle','agree _____ the proposal','to부정사 전용 타동사','to approve','approving','L','agree/decide/plan/fail/refuse + to V!'],
+  ['r25','participle','_____ with the service, clients~','사람 주어(clients) 감정분사','Satisfying','Satisfied','R','사람이 느끼면 -ed, 사물이 유발하면 -ing!'],
+  // 6. modifier (5)
+  ['r26','modifier','_____ more power than','비교급(more) 강조 부사','very','much','R','비교급 앞 very 절대 불가! much/even/far/still/a lot'],
+  ['r27','modifier','_____ attendees are advised','복수명사(attendees) 앞','every','all','R','every/each/another+단수 / all+복수명사!'],
+  ['r28','modifier','Should issues _____,','문두 Should 가정법 도치','원형 (arise)','과거 (arose)','L','Should+S+동사원형(If 생략 도치)!'],
+  ['r29','modifier','a _____ number of permits','제한된 수의(고정 수량)','limited','limiting','L','a limited/growing/large number of + 복수명사'],
+  ['r30','modifier','speed is as _____ as price','be동사(is)+as___as 보어','형용사 (important)','부사 (importantly)','L','as 걷어내면 is ___ → be동사 보어 형용사!'],
+  // 7. collocation (5)
+  ['r31','collocation','in accordance _____','~에 따라 (규정)','with','to','L','in accordance/compliance with + 규정!'],
+  ['r32','collocation','be eligible _____ + 명사','~에 대한 자격이 있다','for','to','L','eligible for+명사 vs eligible to+동사원형!'],
+  ['r33','collocation','on a regular _____','정기적으로','basis','manner','L','on a regular basis vs in a timely manner!'],
+  ['r34','collocation','cut back _____ expenses','비용을 줄이다/삭감하다','on','in','L','cut back on + 지출/출장 (3단어 구동사)'],
+  ['r35','collocation','look forward _____ -ing','~하기를 고대하다','to (전치사)','for','L','look forward to / committed to + 동명사(-ing)!'],
+  // 8. vocab_n (5)
+  ['r36','vocab_n','generous tax _____','기업 유치 세제 혜택','incentive','ingredient','L','tax incentive(세제 혜택), financial incentive'],
+  ['r37','vocab_n','raise a serious _____','심각한 우려를 제기하다','concern','compliment','L','raise a concern/question/issue/objection!'],
+  ['r38','vocab_n','subject to seat _____','좌석 이용 가능 여부에 따라','availability','authority','L','subject to availability/approval/change!'],
+  ['r39','vocab_n','a sudden _____ of staff','인력 부족(해외채용 원인)','shortage','surplus','L','shortage(부족) ↔ surplus(과잉) 반의어!'],
+  ['r40','vocab_n','receipts for _____','업무 경비 환급용 영수증','reimbursement','installment','L','reimbursement(비용 환급) vs installment(할부)'],
+  // 9. vocab_v (5)
+  ['r41','vocab_v','_____ order processing','주문 처리를 효율화하다','streamline','speculate','L','streamline operations/workflow/processing!'],
+  ['r42','vocab_v','_____ funds toward ~','예산을 ~에 배정하다','allocate','accumulate','L','allocate funds/budget/resources to(toward)!'],
+  ['r43','vocab_v','_____ strictly with rules','뒤에 with 동반(준수하다)','comply','obey','L','comply with(자동사) vs obey/follow(타동사)!'],
+  ['r44','vocab_v','_____ that the room fits 80','~임을 확인/검증하다','verify','vacate','L','verify/confirm/ensure + that절!'],
+  ['r45','vocab_v','_____ remarks by 30 min','행사를 30분 연기하다','postpone','persuade','L','postpone = delay = put off (~을 연기하다)'],
+  // 10. vocab_adj (5)
+  ['r46','vocab_adj','attendance is _____','보안 교육 참석 의무적','mandatory','marginal','L','mandatory = compulsory ↔ optional!'],
+  ['r47','vocab_adj','_____ cheaper than bids','비교급 수식(상당히)','considerably','consecutively','L','considerably/significantly + 비교급!'],
+  ['r48','vocab_adj','expect _____ delays','도로공사로 간헐적 지연','intermittent','intact','L','intermittent delays/rain(간헐적인) 850+ 필수어'],
+  ['r49','vocab_adj','financially _____','고비용이라 비현실적','impractical','impartial','L','impractical(비현실적) vs impartial(공정한)'],
+  ['r50','vocab_adj','handle inquiries _____','언론 문의를 요령 있게','tactfully','tightly','L','handle ~ tactfully/professionally/promptly']
+];
+
+const BUILTIN_R=R_RAW.map(r=>({id:r[0],cat:r[1],prompt:r[2],sub:r[3],left:r[4],right:r[5],correct:r[6],explain:r[7],isAI:false}));
+
+const WDICT={marketing:'마케팅',division:'부서',requires:'요구하다',written:'서면의',approval:'승인',regional:'지역의',director:'이사',launching:'출시하다',campaign:'캠페인',laboratory:'연구실',technicians:'기술자들',follow:'따르다',revised:'개정된',safety:'안전',protocols:'규정',strictly:'엄격하게',during:'~동안',equipment:'장비',inspections:'점검',rapid:'빠른',expansion:'확장',logistics:'물류',network:'네트워크',delivery:'배송',dropped:'줄다',comprehensive:'포괄적인',list:'목록',approved:'승인된',vendors:'거래처',posted:'게시된',intranet:'사내망',yesterday:'어제',blueprints:'설계도',municipal:'시의',board:'위원회',prior:'이전의',construction:'공사',quarterly:'분기의',audit:'감사',concludes:'끝나다',accounting:'회계',vouchers:'증빙서류',severe:'심각한',storm:'폭풍',disrupted:'방해하다',freight:'화물',routes:'노선',parcels:'소포',schedule:'일정',relocated:'이전하다',rainfall:'강우',license:'라이선스',expire:'만료되다',therefore:'그러므로',archived:'보관된',beforehand:'미리',insisted:'고집하다',translated:'번역된',contract:'계약서',herself:'직접',deadline:'마감일',halt:'중단',assembly:'조립',storage:'저장',submit:'제출하다',receipts:'영수증',attached:'첨부된',reimbursement:'환급',transaction:'거래',recommended:'권장하다',distributing:'배포하다',newsletters:'소식지',satisfied:'만족한',turnaround:'처리',renewed:'갱신하다',maintenance:'유지보수',delivers:'제공하다',weighing:'무게가 나가다',auditorium:'강당',attendees:'참석자들',arise:'발생하다',directives:'지침',probationary:'수습의',eligible:'자격 있는',subsidized:'보조금 지원의',commuter:'통근자',conducted:'실시되다',regular:'정기적인',basis:'기준, 주기',unauthorized:'무단의',incentive:'혜택, 장려책',attract:'유치하다',manufacturers:'제조사들',counsel:'법률 고문',raised:'제기하다',concern:'우려',regarding:'~에 관해',liability:'책임',clause:'조항',fare:'운임',boarding:'탑승',availability:'이용 가능 여부',automated:'자동화된',inventory:'재고',streamline:'효율화하다',processing:'처리',minimize:'최소화하다',allocate:'배정하다',modernizing:'현대화하다',transit:'교통',suppliers:'공급업체',comply:'준수하다',standards:'기준',retain:'유지하다',certification:'인증',attendance:'참석',mandatory:'의무적인',confidential:'기밀의',proposal:'제안서',considerably:'상당히',cheaper:'더 저렴한',bids:'입찰',resurfacing:'재포장',intermittent:'간헐적인',delays:'지연'};
+
+// ===== 2. PWA & INDEXEDDB (BACKWARD COMPATIBLE WITH v10.1 / v10.2) =====
+function setupPWA(){
+  try{
+    const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3b5bdb"/><stop offset="100%" stop-color="#7950f2"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#g)"/><text x="256" y="235" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="140" fill="#fff">P5</text><text x="256" y="365" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="76" fill="#dbe4ff">900+</text></svg>';
+    const lk=document.createElement('link');lk.rel='manifest';lk.dataset.rt='1';
+    lk.href=URL.createObjectURL(new Blob([JSON.stringify({name:'TOEIC Part 5 마스터 v10.3',short_name:'Part5 마스터',start_url:'./index.html',scope:'./',display:'standalone',background_color:'#f4f6fb',theme_color:'#3b5bdb',icons:[{src:'data:image/svg+xml;base64,'+btoa(svg),sizes:'512x512',type:'image/svg+xml',purpose:'any maskable'}]})],{type:'application/manifest+json'}));
+    document.head.appendChild(lk);
+  }catch(_){}
+  const b=document.getElementById('offlineBadge');
+  if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){
+    navigator.serviceWorker.register('./sw.js').then(()=>{b.textContent='🟢 오프라인 OK';b.classList.add('ok');}).catch(()=>{b.textContent='💾 DB';});
+  }
+}
+
+const DB_NAME='ToeicMasterV10DB',DB_VER=2;
+let dbInst=null;
+const openDB=()=>new Promise(res=>{
+  if(!window.indexedDB)return res(null);
+  try{
+    const rq=indexedDB.open(DB_NAME,DB_VER);
+    rq.onupgradeneeded=e=>{
+      const d=e.target.result;
+      if(!d.objectStoreNames.contains('kv'))d.createObjectStore('kv');
+      if(!d.objectStoreNames.contains('aiQuestions'))d.createObjectStore('aiQuestions',{keyPath:'id'});
+      if(!d.objectStoreNames.contains('aiReflexCards'))d.createObjectStore('aiReflexCards',{keyPath:'id'});
+    };
+    rq.onsuccess=e=>{dbInst=e.target.result;res(dbInst);};
+    rq.onerror=()=>res(null);
+  }catch(_){res(null);}
+});
+const idbOp=(st,mode,fn)=>new Promise(res=>{
+  if(!dbInst)return res(null);
+  try{const rq=fn(dbInst.transaction(st,mode).objectStore(st));rq.onsuccess=()=>res(rq.result??null);rq.onerror=()=>res(null);}catch(_){res(null);}
+});
+const idbGet=(s,k)=>idbOp(s,'readonly',o=>o.get(k));
+const idbPut=(s,v,k)=>idbOp(s,'readwrite',o=>k!==undefined?o.put(v,k):o.put(v));
+const idbAll=s=>idbOp(s,'readonly',o=>o.getAll()).then(r=>r||[]);
+const idbDel=(s,k)=>idbOp(s,'readwrite',o=>o.delete(k));
+const idbClr=s=>idbOp(s,'readwrite',o=>o.clear());
+
+// ===== 3. STATE & RUNTIME =====
+const REC_MODELS=['gemini-flash-latest','gemini-3-flash-preview','gemini-3.0-flash','gemini-2.5-flash-lite','gemini-2.0-flash','gemini-2.0-flash-lite','gemini-1.5-flash','gemini-2.5-pro','gemini-pro-latest'];
+const DEF_STATE={
+  migratedV10:false,theme:'light',blindMode:true,showInlineKo:false,aiSecondCheck:false,
+  apiKey:'',apiModel:'gemini-flash-latest',apiAuthMode:'query',availableModels:[...REC_MODELS],
+  history:{},timeLogs:[],trapCounts:{},srsMap:{},savedChunks:[],
+  reflexBest:0,reflexMissed:[],activeSession:null,
+  mockRounds:[],roundScores:{}
+};
+let S=JSON.parse(JSON.stringify(DEF_STATE));
+let aiQ=[],aiR=[],tab='quiz';
+let quiz=null,qInt=null,bInt=null,paused=false,expSet=new Set();
+let lCfg={mode:'drill',cat:'all',cnt:30};
+let rf={on:false,cat:'all',spd:2.0,cards:[],idx:0,strk:0,ok:0,miss:[],tInt:null,rem:2000,fb:null};
+let rfGenCat='balanced',rfJob={on:false,done:0,tot:0};
+let srsTab='review',hideKo=false,twinId=null,srsExp=null;
+let qJob={on:false,done:0,tot:0},fCat='balanced';
+let apiBusy=false,apiLogs=[],apiRes=null,showKey=false;
+let armReset=false,armClrR=false;
+
+const allQ=()=>[...BUILTIN_Q,...aiQ];
+const qById=id=>BUILTIN_Q.find(q=>q.id===id)||aiQ.find(q=>q.id===id)||null;
+const allR=()=>[...BUILTIN_R,...aiR];
+const normRCat=c=>CMAP[c]?c:(c==='전접부'?'prep_conj':(c==='콜로케이션'?'collocation':'collocation'));
+
+async function saveS(){
+  await idbPut('kv',S,'appState');
+  try{localStorage.setItem('toeic_v10_meta',JSON.stringify({apiKey:S.apiKey,apiModel:S.apiModel,apiAuthMode:S.apiAuthMode,availableModels:S.availableModels,theme:S.theme}));}catch(_){}
+  updSrsBdg();
+}
+
+function ensureRound1(){
+  if(!Array.isArray(S.mockRounds))S.mockRounds=[];
+  if(!S.roundScores||typeof S.roundScores!=='object')S.roundScores={};
+  if(!S.mockRounds.some(r=>r.id==='round_1')){
+    S.mockRounds.unshift({id:'round_1',num:1,title:'Test 1 (내장 30제 고정)',qIds:BUILTIN_Q.map(q=>q.id),createdAt:Date.now()});
+  }
+}
+
+function getUnseenRoundPool(){
+  const assigned=new Set();
+  (S.mockRounds||[]).forEach(r=>(r.qIds||[]).forEach(id=>assigned.add(id)));
+  return aiQ.filter(q=>!assigned.has(q.id)&&!S.history[q.id]);
+}
+
+// ===== 4. UTILITIES =====
+const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const fmtT=sec=>{const s=Math.max(0,Math.round(sec));return `${String(Math.floor(s/60)).padStart(2,'0')}:${String(s%60).padStart(2,'0')}`;};
+function shuf(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+let tTmr=null;
+function toast(msg,actL,actFn){
+  const t=document.getElementById('tst'),m=document.getElementById('tstM'),b=document.getElementById('tstA');
+  m.textContent=msg;
+  if(actL&&actFn){b.textContent=actL;b.classList.remove('hidden');b.onclick=()=>{t.classList.remove('show');actFn();};}
+  else{b.classList.add('hidden');b.onclick=null;}
+  t.classList.add('show');clearTimeout(tTmr);tTmr=setTimeout(()=>t.classList.remove('show'),actL?7000:3200);
+}
+
+function shufOpts(q){
+  const ks=['A','B','C','D'],pm=shuf(ks),o={},p={},m={},r={};let na='A';
+  ks.forEach((nk,i)=>{const ok=pm[i];o[nk]=q.options[ok];p[nk]=q.optPos?.[ok]||'';m[nk]=q.optMeanings?.[ok]||'';r[nk]=q.optReasons?.[ok]||'';if(ok===q.answer)na=nk;});
+  return {...q,options:o,optPos:p,optMeanings:m,optReasons:r,answer:na,_shuf:true};
+}
+
+function updSrsBdg(){
+  const n=Date.now(),due=Object.values(S.srsMap).filter(x=>x.stage<4&&x.nextDue<=n).length;
+  const el=document.getElementById('srsBdg');
+  if(due>0){el.textContent=due>99?'99+':due;el.classList.remove('hidden');}else el.classList.add('hidden');
+}
+
+const SRS_D=[0,1,3,7,14];
+function recAtt(q,pick,sec){
+  const ok=pick===q.answer,fast=ok&&sec<=20,st=ok?(fast?'fast':'slow'):'miss',bid=q.origId||q.id;
+  const pv=S.history[bid]||{attempts:0,correct:0,fast:0};
+  S.history[bid]={attempts:pv.attempts+1,correct:pv.correct+(ok?1:0),fast:pv.fast+(fast?1:0),lastStatus:st,lastSec:Number(sec.toFixed(1)),lastPick:pick,updatedAt:Date.now()};
+  S.timeLogs.push({qId:bid,cat:q.cat||'pos',sec:Number(sec.toFixed(1)),ok,fast,trapType:q.trapType||'기타 패턴',ts:Date.now()});
+  if(S.timeLogs.length>2000)S.timeLogs=S.timeLogs.slice(-2000);
+  if(!fast&&q.trapType)S.trapCounts[q.trapType]=(S.trapCounts[q.trapType]||0)+(ok?1:2);
+  const cs=S.srsMap[bid];
+  if(!fast)S.srsMap[bid]={stage:0,nextDue:Date.now(),wrongCount:(cs?cs.wrongCount:0)+1,lastStatus:st};
+  else if(cs){const ns=Math.min(4,cs.stage+1);S.srsMap[bid]={stage:ns,nextDue:Date.now()+SRS_D[ns]*86400000,wrongCount:cs.wrongCount,lastStatus:'fast'};}
+  saveS();
+}
+
+// ===== 5. CHUNK POPUP & 4-BLOCK EXPLANATION =====
+const closePop=()=>document.getElementById('cBg').classList.remove('show');
+function wLook(w){
+  const c=w.toLowerCase().replace(/[^a-z'-]/g,'');if(!c)return '';
+  if(WDICT[c])return WDICT[c];
+  for(const sf of ['s','es','ed','ing','ly'])if(c.endsWith(sf)&&c.length>sf.length+2&&WDICT[c.slice(0,-sf.length)])return WDICT[c.slice(0,-sf.length)];
+  return '';
+}
+function saveChunk(ph,mn,tp=''){
+  const c=(ph||'').trim();if(!c)return;
+  if(!S.savedChunks.some(x=>x.phrase.toLowerCase()===c.toLowerCase())){
+    S.savedChunks.unshift({phrase:c,meaning:mn||'',tip:tp,savedAt:Date.now()});saveS();toast(`청크장에 저장됨: ${c}`);
+  }else toast('이미 청크장에 저장되어 있습니다.');
+}
+function openPop(ch){
+  const sv=S.savedChunks.some(x=>x.phrase.toLowerCase()===ch.text.toLowerCase());
+  const rn={S:'주어(S)',V:'동사(V)',O:'목적어(O)',C:'보어(C)',CLUE:'★결정단서',MOD:'수식청크'};
+  const wh=ch.text.split(/\s+/).filter(Boolean).map(w=>{const m=wLook(w);return `<div class="wpl">${esc(w)}${m?`<span>${esc(m)}</span>`:'<span style="color:var(--mut)">기능어</span>'}</div>`;}).join('');
+  document.getElementById('cPop').innerHTML=`
+    <div class="bet" style="margin-bottom:7px"><span class="pill ${ch.role==='CLUE'?'a':'b'}">${rn[ch.role]||'청크'}</span><button type="button" class="ibtn" id="bClP">✕ 닫기</button></div>
+    <div style="font-size:19px;font-weight:900;margin-bottom:3px">${esc(ch.text)}</div>
+    <div style="font-size:15px;font-weight:800;color:var(--pri);margin-bottom:9px">${esc(ch.ko)}</div>
+    ${ch.tip?`<div class="dal info" style="margin:0 0 10px">💡 <strong>포인트:</strong> ${esc(ch.tip)}</div>`:''}
+    <div class="row" style="margin-bottom:10px">
+      <button type="button" class="btn sm ${sv?'bg':'bp'}" id="bSvP">${sv?'✓ 저장됨':'+ 청크장 저장'}</button>
+      <button type="button" class="btn sm bo" id="bTgW">낱단어 분해 ▾</button>
+    </div>
+    <div id="wBox" class="hidden"><div class="wgrd">${wh}</div></div>`;
+  document.getElementById('cBg').classList.add('show');
+  document.getElementById('bClP').onclick=closePop;
+  document.getElementById('bTgW').onclick=()=>{const h=document.getElementById('wBox').classList.toggle('hidden');document.getElementById('bTgW').textContent=h?'낱단어 분해 ▾':'낱단어 분해 ▴';};
+  document.getElementById('bSvP').onclick=()=>{saveChunk(ch.text,ch.ko,ch.tip||'');const b=document.getElementById('bSvP');b.className='btn sm bg';b.textContent='✓ 저장됨';};
+}
+document.getElementById('cBg').addEventListener('click',e=>{if(e.target.id==='cBg')closePop();});
+window.addEventListener('scroll',()=>{if(document.getElementById('cBg').classList.contains('show'))closePop();},{passive:true});
+
+function expHTML(q,pk,sec,pfx){
+  const ok=pk===q.answer,fast=ok&&sec<=20,cls=ok?(fast?'fast':'slow'):'miss';
+  const stx=pk==='REVIEW_ONLY'?`📖 해설 보기 (정답: ${q.answer})`
+    :(ok?(fast?`✅ 20초 내 정답! (${sec.toFixed(1)}초)`:`△ 지연 정답 (${sec.toFixed(1)}초 · SRS 등록)`)
+    :`❌ 오답 (선택 ${pk||'미선택'} / 정답 ${q.answer} · ${sec.toFixed(1)}초)`);
+  const rs={S:'S',V:'V',O:'O',C:'C',CLUE:'★단서',MOD:'수식'};
+  const chs=(q.chunks||[]).map((c,i)=>`<button type="button" class="cchp r${esc(c.role||'MOD')}" data-ec="${pfx}:${i}"><span class="ctop"><span class="ctag">${rs[c.role]||'청크'}</span><span class="cen ${c.isBlank?'cbmk':''}">${esc(c.text)}</span></span><span class="cko ${S.showInlineKo?'':'hidden'}">${esc(c.ko)}</span></button>`).join('');
+  const ops=['A','B','C','D'].map(k=>{
+    const isA=k===q.answer,isW=!isA&&k===pk&&pk!=='REVIEW_ONLY';
+    return `<div class="oei ${isA?'ans':(isW?'wp':'')}"><div class="oeh"><span>${isA?'✅':(isW?'❌':'•')} (${k}) ${esc(q.options[k])}</span>${q.optPos?.[k]?`<span class="ptag">${esc(q.optPos[k])}</span>`:''}<span style="font-size:12.5px">${esc(q.optMeanings?.[k]||'')}</span></div><div class="rtxt">${esc(q.optReasons?.[k]||'')}</div></div>`;
+  }).join('');
+  const col=q.collocation||{phrase:'',meaning:''},csv=col.phrase&&S.savedChunks.some(x=>x.phrase.toLowerCase()===col.phrase.toLowerCase());
+  return `<div class="expw">
+    <div class="exps ${pk==='REVIEW_ONLY'?'fast':cls}"><span>${stx}</span><span class="pill">${esc(CMAP[q.cat]?.name||q.cat)}</span></div>
+    <div class="b3s"><h4>⚡ 3초 컷 근거 · 접근 순서 · 실전 팁</h4>
+      <div class="rln"><strong>⚡ 3초 근거:</strong> ${esc(q.quickRule)}</div>
+      <div class="rln"><strong>🧭 접근 순서:</strong> ${esc(q.approach)}</div>
+      <div class="rln"><strong>💡 실전 팁:</strong> ${esc(q.tip)}</div>
+    </div>
+    <div class="bch">
+      <div class="bet"><strong style="font-size:13.5px">🧩 청크 직독직해 & 문장 구조 해부</strong>
+        <label class="sw-w" data-iko><span>직독직해 바로보기</span><span class="sw ${S.showInlineKo?'on':''}"></span></label>
+      </div>
+      <div class="lrow"><span class="leg lS">S 주어</span><span class="leg lV">V 동사</span><span class="leg lO">O/C</span><span class="leg lC">★ 단서</span><span style="color:var(--mut)">· 청크 터치 시 팝업</span></div>
+      <div class="cflw">${chs}</div>
+    </div>
+    <div><div style="font-weight:800;font-size:13.5px;margin-bottom:7px">📋 4지선다(A~D) 품사 · 뜻 · 탈락 근거</div><div class="bopt">${ops}</div></div>
+    ${col.phrase?`<div class="bcol"><div><div style="font-size:11px;color:var(--pri);font-weight:800">🏷️ 핵심 콜로케이션</div><div style="font-size:14.5px;font-weight:900">${esc(col.phrase)} <span style="font-weight:600;color:var(--sub);font-size:13px">— ${esc(col.meaning)}</span></div></div><button type="button" class="btn sm ${csv?'bg':'bp'}" data-scol="${pfx}">${csv?'✓ 저장됨':'+ 청크장'}</button></div>`:''}
+  </div>`;
+}
+
+function bindExp(el,qMap){
+  el.querySelectorAll('[data-ec]').forEach(b=>b.onclick=()=>{const[p,i]=b.dataset.ec.split(':');if(qMap[p]?.chunks?.[+i])openPop(qMap[p].chunks[+i]);});
+  el.querySelectorAll('[data-iko]').forEach(w=>w.onclick=()=>{
+    S.showInlineKo=!S.showInlineKo;saveS();
+    document.querySelectorAll('.cko').forEach(k=>k.classList.toggle('hidden',!S.showInlineKo));
+    document.querySelectorAll('[data-iko] .sw').forEach(s=>s.classList.toggle('on',S.showInlineKo));
+  });
+  el.querySelectorAll('[data-scol]').forEach(b=>b.onclick=()=>{const q=qMap[b.dataset.scol];if(q?.collocation){saveChunk(q.collocation.phrase,q.collocation.meaning,q.quickRule);b.className='btn sm bg';b.textContent='✓ 저장됨';}});
+}
+
+function renderSent(sent,blind,rev){
+  if(!blind||rev)return esc(sent).replace('_____',rev?`<span class="bslot">${esc(rev)}</span>`:'<span class="bslot">_____</span>');
+  const tks=sent.split(/(\s+)/),wp=[];tks.forEach((t,i)=>{if(t.trim())wp.push(i);});
+  const bi=wp.findIndex(i=>tks[i].includes('_____'));
+  if(bi<0)return esc(sent).replace('_____','<span class="bslot">_____</span>');
+  const cr=new Set(wp.slice(Math.max(0,bi-2),Math.min(wp.length,bi+3)));
+  return tks.map((t,i)=>!t.trim()?t:(t.includes('_____')?esc(t).replace('_____','<span class="bslot">_____</span>'):(cr.has(i)?`<span class="swd">${esc(t)}</span>`:`<span class="bw">${esc(t)}</span>`))).join('');
+}
+
+// ===== 6. TAB 1: 🎯 실전 (집중 드릴 + B안 실전 회차 타임어택) =====
+function stopQT(){clearInterval(qInt);qInt=null;clearInterval(bInt);bInt=null;}
+
+function startQuiz(mode,qs,opts={}){
+  stopQT();if(!qs.length){toast('출제할 문제가 없습니다.');return;}
+  const lim=mode==='timeattack'?Math.round(qs.length*22):(mode==='retest15'?15:0);
+  quiz={mode,title:opts.title||(mode==='drill'?'집중 드릴':(mode==='timeattack'?`${qs.length}제 타임어택`:'15초 백지 재시험')),
+    roundId:opts.roundId||null,reviewOnly:!!opts.reviewOnly,
+    qs,idx:0,picks:{},times:{},elims:{},hints:{},qEl:0,taRem:lim,taTotal:lim,rRem:15,bRem:0,bOn:false,done:!!opts.reviewOnly};
+  paused=false;expSet.clear();
+  if(opts.reviewOnly){qs.forEach((_,i)=>expSet.add(i));}
+  else{initQ();saveSess();}
+  tab='quiz';updNav();render();
+}
+
+function initQ(){
+  stopQT();if(!quiz||quiz.done)return;
+  const q=quiz.qs[quiz.idx],ansd=quiz.picks[quiz.idx]!==undefined&&quiz.mode!=='timeattack';
+  quiz.qEl=quiz.times[quiz.idx]||0;quiz.rRem=15;
+  const sb=S.blindMode&&q.isGrammar&&!ansd&&quiz.picks[quiz.idx]===undefined;
+  quiz.bOn=sb;quiz.bRem=sb?4000:0;
+  if(sb){
+    bInt=setInterval(()=>{
+      if(paused||!quiz||!quiz.bOn)return;
+      quiz.bRem-=100;
+      const f=document.getElementById('bFil'),c=document.getElementById('bSec');
+      if(f)f.style.width=`${Math.max(0,(quiz.bRem/4000)*100)}%`;
+      if(c)c.textContent=`${Math.max(0,quiz.bRem/1000).toFixed(1)}초`;
+      if(quiz.bRem<=0)unblur();
+    },100);
+  }
+  qInt=setInterval(()=>{
+    if(paused||!quiz||quiz.done)return;
+    const dd=quiz.mode!=='timeattack'&&quiz.picks[quiz.idx]!==undefined;
+    if(!dd){quiz.qEl+=.2;quiz.times[quiz.idx]=quiz.qEl;}
+    if(quiz.mode==='timeattack'){
+      quiz.taRem=Math.max(0,quiz.taRem-.2);
+      const t=document.getElementById('taClk');
+      if(t){t.textContent=`⏱️ ${fmtT(quiz.taRem)}`;t.classList.toggle('w',quiz.taRem<=60);}
+      if(quiz.taRem<=0){finishTA();return;}
+    }else if(quiz.mode==='retest15'&&!dd){
+      quiz.rRem=Math.max(0,quiz.rRem-.2);
+      const r=document.getElementById('qClk');
+      if(r){r.textContent=`⚡ ${quiz.rRem.toFixed(1)}초`;r.classList.toggle('w',quiz.rRem<=5);}
+      if(quiz.rRem<=0){pickOpt(null,true);return;}
+    }else{
+      const c=document.getElementById('qClk');
+      if(c&&!dd){c.textContent=`⏱️ ${quiz.qEl.toFixed(1)}초`;c.classList.toggle('w',quiz.qEl>20);}
+    }
+  },200);
+}
+
+function unblur(){
+  if(!quiz||!quiz.bOn)return;
+  quiz.bOn=false;quiz.bRem=0;clearInterval(bInt);bInt=null;
+  const b=document.getElementById('sBox');
+  if(b){b.classList.remove('ba');b.querySelectorAll('.bw').forEach(w=>{w.style.filter='none';w.style.opacity='1';});document.getElementById('bUi')?.remove();}
+}
+
+function saveSess(){
+  if(!quiz||quiz.done||quiz.reviewOnly)S.activeSession=null;
+  else S.activeSession={mode:quiz.mode,title:quiz.title,roundId:quiz.roundId,qIds:quiz.qs.map(q=>q.id),inQ:quiz.qs.filter(q=>q._twin||q._shuf),idx:quiz.idx,picks:quiz.picks,times:quiz.times,taRem:quiz.taRem,taTotal:quiz.taTotal};
+  saveS();
+}
+
+function resumeSess(){
+  const s=S.activeSession;if(!s||!Array.isArray(s.qIds))return;
+  const im=Object.fromEntries((s.inQ||[]).map(q=>[q.id,q]));
+  const qs=s.qIds.map(id=>im[id]||qById(id)).filter(Boolean);
+  if(!qs.length){S.activeSession=null;saveS();render();return;}
+  stopQT();
+  quiz={mode:s.mode,title:s.title,roundId:s.roundId||null,reviewOnly:false,qs,idx:Math.min(s.idx||0,qs.length-1),picks:s.picks||{},times:s.times||{},elims:{},hints:{},qEl:s.times?.[s.idx]||0,taRem:s.taRem||660,taTotal:s.taTotal||Math.round(qs.length*22),rRem:15,bRem:0,bOn:false,done:false};
+  paused=false;initQ();render();
+}
+
+function pickOpt(ltr,to=false){
+  if(!quiz||quiz.done)return;
+  const i=quiz.idx;if(quiz.mode!=='timeattack'&&quiz.picks[i]!==undefined)return;
+  unblur();quiz.picks[i]=to?'TIMEOUT':ltr;
+  const sc=Math.max(.5,quiz.times[i]||quiz.qEl||1);quiz.times[i]=sc;
+  if(quiz.mode!=='timeattack'){recAtt(quiz.qs[i],quiz.picks[i],sc);stopQT();}
+  saveSess();render();
+}
+
+function finishTA(){
+  if(!quiz||quiz.done)return;
+  stopQT();quiz.done=true;
+  let ok=0;
+  quiz.qs.forEach((q,i)=>{
+    const pk=quiz.picks[i]||'TIMEOUT',sc=quiz.times[i]||22;
+    if(pk===q.answer)ok++;
+    recAtt(q,pk,sc);
+  });
+  const tot=quiz.qs.length,used=Math.max(1,Math.round((quiz.taTotal||tot*22)-quiz.taRem));
+  const pass=(ok/tot)>=.85&&used<=(quiz.taTotal||tot*22);
+  if(quiz.roundId){
+    const pv=S.roundScores[quiz.roundId];
+    const rec={ok,total:tot,sec:used,pass,ts:Date.now()};
+    S.roundScores[quiz.roundId]={
+      first:pv?.first||rec, // NEVER overwrite official first-attempt score!
+      latest:rec,
+      bestOk:Math.max(pv?.bestOk||0,ok),
+      attempts:(pv?.attempts||0)+1
+    };
+  }
+  S.activeSession=null;saveS();render();
+}
+
+function createMockRound(isPartial=false){
+  const pool=getUnseenRoundPool();
+  const cnt=isPartial?Math.min(pool.length,29):30;
+  if(pool.length<cnt||cnt<5){toast('미풀이 새 문제가 부족합니다.');return;}
+  const nextNum=(S.mockRounds.reduce((m,r)=>Math.max(m,r.num||0),0))+1;
+  const picked=shuf(pool).slice(0,cnt);
+  const rnd={id:`round_${nextNum}_${Date.now().toString(36)}`,num:nextNum,title:`Test ${nextNum} (${cnt===30?'미풀이 30제':'미니 '+cnt+'제'})`,qIds:picked.map(q=>q.id),createdAt:Date.now()};
+  S.mockRounds.push(rnd);saveS();
+  toast(`🆕 Test ${nextNum} 생성 완료! 바로 11분 컷 응시를 시작합니다.`);
+  startQuiz('timeattack',picked,{title:rnd.title,roundId:rnd.id});
+}
+
+function renderQuizTab(root){
+  if(!quiz){renderLauncher(root);return;}
+  if(quiz.done){renderSummary(root);return;}
+  const q=quiz.qs[quiz.idx],pk=quiz.picks[quiz.idx],dd=quiz.mode!=='timeattack'&&pk!==undefined;
+  const elms=quiz.elims[quiz.idx]||[],hOn=!!quiz.hints[quiz.idx];
+  const ops=['A','B','C','D'].map(k=>{
+    let c='';if(dd){if(k===q.answer)c='ok';else if(k===pk)c='no';}else if(pk===k)c='sel';
+    const st=elms.includes(k)&&!dd?'st':'';
+    return `<div class="orow"><button type="button" class="obtn ${c} ${st}" data-pk="${k}"><span class="olet">${k}</span><span>${esc(q.options[k])}</span></button>${!dd?`<button type="button" class="ebtn ${st?'on':''}" data-el="${k}">✕</button>`:''}</div>`;
+  }).join('');
+
+  root.innerHTML=`
+    <div class="card" style="padding:14px">
+      <div class="bet" style="margin-bottom:9px">
+        <div class="row">
+          <button type="button" class="btn sm bo" id="bExQ">← 목록</button>
+          <span class="pill b">${esc(quiz.title)} · ${quiz.idx+1}/${quiz.qs.length}</span>
+          <span class="pill">${esc(CMAP[q.cat]?.short||q.cat)}</span>
+          ${q._twin?'<span class="pill u">🧬 쌍둥이</span>':''}${q._shuf?'<span class="pill a">🔀 셔플</span>':''}
+        </div>
+        <div class="row">
+          ${quiz.mode==='timeattack'?`<span id="taClk" class="qtm ${quiz.taRem<=60?'w':''}">⏱️ ${fmtT(quiz.taRem)}</span>`
+            :`<span id="qClk" class="qtm">${quiz.mode==='retest15'?`⚡ ${quiz.rRem.toFixed(1)}초`:`⏱️ ${(quiz.times[quiz.idx]||quiz.qEl).toFixed(1)}초`}</span>`}
+          <button type="button" class="ibtn" id="bPau">⏸</button>
+        </div>
+      </div>
+      <div class="bet" style="margin-bottom:9px">
+        <label class="sw-w" id="tgBlQ"><span>🕶️ 블라인드 3초 컷</span><span class="sw ${S.blindMode?'on':''}"></span></label>
+        ${!q.isGrammar?'<span class="pill">📖 어휘 전체 표시</span>':(quiz.bOn?'<span class="pill u">구조 스포트라이트</span>':'')}
+      </div>
+      <div id="sBox" class="sbox ${quiz.bOn?'ba':''}">
+        <div>${renderSent(q.sentence,quiz.bOn,dd?q.options[q.answer]:null)}</div>
+        ${quiz.bOn?`<div id="bUi"><div class="bbar"><div id="bFil" class="bfill" style="width:${(quiz.bRem/4000)*100}%"></div></div><div class="bcap"><span>🕶️ 빈칸 앞뒤만 보고 구조 포착! (터치/Space 즉시 해제)</span><span id="bSec">${(quiz.bRem/1000).toFixed(1)}초</span></div></div>`:''}
+      </div>
+      ${hOn&&!dd?`<div class="dal info" style="margin:0 0 11px">🧭 <strong>힌트:</strong> ${esc(q.approach)}</div>`:''}
+      <div class="olist">${ops}</div>
+      ${dd?expHTML(q,pk,quiz.times[quiz.idx]||1,'d'):''}
+    </div>
+    <div class="qbar">
+      ${!dd?'<button type="button" class="btn bo sm" id="bHnt" style="flex:.8">💡 힌트</button>':''}
+      <button type="button" class="btn bo sm" id="bPrv" ${quiz.idx===0?'disabled':''} style="flex:.8">◀ 이전</button>
+      ${quiz.idx<quiz.qs.length-1?'<button type="button" class="btn bp" id="bNxt" style="flex:1.6">다음 문제 ▶</button>'
+        :(quiz.mode==='timeattack'?'<button type="button" class="btn bg" id="bSub" style="flex:1.6">🏁 최종 채점</button>'
+          :'<button type="button" class="btn bg" id="bFin" style="flex:1.6">🏁 결과 보기</button>')}
+    </div>`;
+
+  document.getElementById('bExQ').onclick=()=>{stopQT();saveSess();quiz=null;render();};
+  document.getElementById('bPau').onclick=()=>{paused=true;document.getElementById('pOv').classList.add('show');};
+  document.getElementById('tgBlQ').onclick=()=>{S.blindMode=!S.blindMode;saveS();if(!S.blindMode)unblur();render();};
+  const sb=document.getElementById('sBox');if(sb&&quiz.bOn)sb.onclick=unblur;
+  root.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>pickOpt(b.dataset.pk));
+  root.querySelectorAll('[data-el]').forEach(b=>b.onclick=()=>{const k=b.dataset.el,a=quiz.elims[quiz.idx]||[];quiz.elims[quiz.idx]=a.includes(k)?a.filter(x=>x!==k):[...a,k];render();});
+  const bh=document.getElementById('bHnt');if(bh)bh.onclick=()=>{quiz.hints[quiz.idx]=true;unblur();render();};
+  document.getElementById('bPrv').onclick=()=>{if(quiz.idx>0){quiz.idx--;initQ();saveSess();render();window.scrollTo(0,0);}};
+  const bn=document.getElementById('bNxt');if(bn)bn.onclick=()=>{quiz.idx++;initQ();saveSess();render();window.scrollTo(0,0);};
+  const bs=document.getElementById('bSub');if(bs)bs.onclick=finishTA;
+  const bf=document.getElementById('bFin');if(bf)bf.onclick=()=>{stopQT();quiz.done=true;S.activeSession=null;saveS();render();};
+  if(dd)bindExp(root,{d:q});
+}
+
+function renderSummary(root){
+  const tot=quiz.qs.length,qm={};let ok=0,fast=0,sum=0;
+  quiz.qs.forEach((q,i)=>{const p=quiz.picks[i],s=quiz.times[i]||0;sum+=s;if(p===q.answer){ok++;if(s<=20)fast++;}});
+  const acc=Math.round((ok/tot)*100),avg=(sum/tot).toFixed(1),e30=Math.round((sum/tot)*30);
+  const usedSec=quiz.mode==='timeattack'?Math.max(1,Math.round((quiz.taTotal||tot*22)-quiz.taRem)):Math.round(sum);
+  const rSc=quiz.roundId?S.roundScores[quiz.roundId]:null;
+
+  const list=quiz.qs.map((q,i)=>{
+    const p=quiz.reviewOnly?'REVIEW_ONLY':(quiz.picks[i]||'미선택'),s=quiz.times[i]||0,isO=p===q.answer;
+    const bdg=quiz.reviewOnly?'<span class="pill b">📖 해설</span>':(isO?(s<=20?'<span class="pill g">✅ 20초컷</span>':'<span class="pill a">△ 지연</span>'):'<span class="pill r">❌ 오답</span>');
+    const op=expSet.has(i),pfx=`s_${i}`;qm[pfx]=q;
+    return `<div class="card" style="padding:11px;margin-bottom:9px">
+      <div class="bet" style="cursor:pointer" data-ts="${i}">
+        <div class="row"><strong>#${i+1}</strong> ${bdg} <span class="pill">${esc(CMAP[q.cat]?.short||q.cat)}</span> ${quiz.reviewOnly?'':`<span style="font-size:11.5px;color:var(--sub)">${s.toFixed(1)}초 · ${esc(p)}/${q.answer}</span>`}</div>
+        <span style="font-weight:800;color:var(--pri);font-size:12px">${op?'접기 ▴':'4블록 해설 ▾'}</span>
+      </div>
+      <div style="font-size:13px;color:var(--sub);margin-top:5px">${esc(q.sentence)}</div>
+      ${op?expHTML(q,p,s,pfx):''}
+    </div>`;
+  }).join('');
+
+  root.innerHTML=`
+    <div class="card">
+      <h3 class="ctit">${quiz.reviewOnly?`📋 ${esc(quiz.title)} 전체 해설`:`🏁 ${esc(quiz.title)} 채점 완료`}</h3>
+      ${!quiz.reviewOnly?`
+        <div class="g4" style="margin:10px 0">
+          <div class="kpi"><div class="kval">${ok}/${tot}</div><div class="klbl">정답 (${acc}%)</div></div>
+          <div class="kpi"><div class="kval" style="color:var(--grn)">${fast}</div><div class="klbl">20초 내 컷</div></div>
+          <div class="kpi"><div class="kval">${quiz.mode==='timeattack'?fmtT(usedSec):avg+'초'}</div><div class="klbl">${quiz.mode==='timeattack'?'총 소요시간':'문제당 평균'}</div></div>
+          <div class="kpi"><div class="kval" style="color:${e30<=660?'var(--grn)':'var(--red)'}">${fmtT(e30)}</div><div class="klbl">30제 환산(11:00)</div></div>
+        </div>
+        ${rSc?`<div class="dal ${rSc.first.pass?'ok':'info'}" style="margin:0 0 11px">🏆 <strong>초면 공식 기록(보존):</strong> ${rSc.first.ok}/${rSc.first.total} (${Math.round(rSc.first.ok/rSc.first.total*100)}%) · ${fmtT(rSc.first.sec)} · ${rSc.first.pass?'11분 컷 통과!':'목표 미달'} ${rSc.attempts>1?`| 재풀이 ${rSc.attempts-1}회 (최고 ${rSc.bestOk}/${rSc.first.total})`:''}</div>`:''}
+      `:''}
+      <div class="row">
+        <button type="button" class="btn bp" id="bBkL" style="flex:1">🎯 목록으로</button>
+        ${!quiz.reviewOnly?'<button type="button" class="btn bs" id="bExW" style="flex:1">❌ 오답·지연 해설 펼치기</button>':''}
+      </div>
+    </div>${list}`;
+
+  document.getElementById('bBkL').onclick=()=>{quiz=null;render();};
+  const bw=document.getElementById('bExW');if(bw)bw.onclick=()=>{quiz.qs.forEach((q,i)=>{if(quiz.picks[i]!==q.answer||(quiz.times[i]||0)>20)expSet.add(i);});render();};
+  root.querySelectorAll('[data-ts]').forEach(e=>e.onclick=()=>{const i=+e.dataset.ts;expSet.has(i)?expSet.delete(i):expSet.add(i);render();});
+  bindExp(root,qm);
+}
+
+function renderLauncher(root){
+  ensureRound1();
+  const aq=allQ(),s=S.activeSession;
+  const chips=[{id:'all',l:`전체 (${aq.length})`},...(aiQ.length?[{id:'ai',l:`🤖 AI (${aiQ.length})`}]:[]),...CATEGORIES.map(c=>({id:c.id,l:`${c.short} (${aq.filter(q=>q.cat===c.id).length})`}))];
+  const pool=lCfg.cat==='all'?aq:(lCfg.cat==='ai'?aiQ:aq.filter(q=>q.cat===lCfg.cat));
+  const unseen=getUnseenRoundPool(),uCnt=unseen.length,need=Math.max(0,30-uCnt);
+  const nextNum=(S.mockRounds.reduce((m,r)=>Math.max(m,r.num||0),0))+1;
+
+  const roundsHtml=S.mockRounds.map(r=>{
+    const sc=S.roundScores[r.id],f=sc?.first,lt=sc?.latest;
+    const fTxt=f?`초면 공식: ${f.ok}/${f.total} (${Math.round(f.ok/f.total*100)}%) · ${fmtT(f.sec)}`:'미응시 (초면 11분 컷 대기)';
+    const bdg=f?(f.pass?'<span class="pill g">✅ 11분 컷 통과</span>':'<span class="pill r">⚠️ 목표 미달</span>'):'<span class="pill b">🆕 미응시</span>';
+    return `<div class="rndc ${f?.pass?'pass':''}">
+      <div class="bet" style="margin-bottom:5px"><strong style="font-size:14.5px">${esc(r.title)}</strong>${bdg}</div>
+      <div style="font-size:12.5px;font-weight:700;color:var(--sub);margin-bottom:8px">${fTxt}${sc?.attempts>1&&lt?`<br><span style="color:var(--pri)">최근 재풀이: ${lt.ok}/${lt.total} · ${fmtT(lt.sec)} (최고 ${sc.bestOk}/${lt.total}, 총 ${sc.attempts}회)</span>`:''}</div>
+      <div class="row">
+        <button type="button" class="btn sm ${f?'bs':'bp'}" data-rtake="${esc(r.id)}" style="flex:1">${f?'🔄 재풀이 응시':'⏱️ 11분 컷 응시'}</button>
+        <button type="button" class="btn sm bo" data-rrev="${esc(r.id)}">📋 해설 다시보기</button>
+      </div>
+    </div>`;
+  }).join('');
+
+  root.innerHTML=`
+    ${s?`<div class="card" style="border-color:var(--pri);background:var(--pris)"><div class="bet"><div><div style="font-size:11.5px;font-weight:800;color:var(--pri)">💾 자동저장된 세션</div><div style="font-size:14.5px;font-weight:900">${esc(s.title)} · ${(s.idx||0)+1}/${s.qIds.length}번</div></div><div class="row"><button type="button" class="btn bp sm" id="bResS">▶ 이어 풀기</button><button type="button" class="btn bo sm" id="bDisS">삭제</button></div></div></div>`:''}
+    <div class="card">
+      <h2 class="ctit">🎯 Part 5 11분 컷 실전 트레이닝</h2>
+      <div class="seg" style="margin-bottom:13px">
+        <button type="button" class="${lCfg.mode==='drill'?'active':''}" data-lm="drill">⚡ 집중 드릴 (즉시 해설)</button>
+        <button type="button" class="${lCfg.mode==='rounds'?'active':''}" data-lm="rounds">⏱️ 실전 회차 타임어택 (중복 0%)</button>
+      </div>
+      ${lCfg.mode==='drill'?`
+        <div style="font-size:12px;font-weight:800;color:var(--sub);margin-bottom:6px">유형 선택 (출제 가능: ${pool.length}제)</div>
+        <div class="cscr" style="margin-bottom:12px">${chips.map(c=>`<button type="button" class="chip ${lCfg.cat===c.id?'active':''}" data-lc="${c.id}">${esc(c.l)}</button>`).join('')}</div>
+        <div class="row" style="margin-bottom:12px"><span style="font-size:12px;font-weight:800;color:var(--sub)">문항 수:</span>${[10,20,30].map(n=>`<button type="button" class="chip ${lCfg.cnt===n?'active':''}" data-ln="${n}">${n}제</button>`).join('')}</div>
+        <div class="bet" style="padding:10px 12px;border-radius:12px;background:var(--purs);margin-bottom:13px">
+          <div><div style="font-size:13px;font-weight:900;color:var(--pur)">🕶️ 블라인드 3초 컷 강제 모드</div><div style="font-size:11px;color:var(--sub)">문법·전접부 4초간 앞뒤 블러 (어휘는 자동 전체 표시)</div></div>
+          <label class="sw-w" id="tgBlL"><span class="sw ${S.blindMode?'on':''}"></span></label>
+        </div>
+        <button type="button" class="btn bp full" id="bGoD" style="padding:13px">🚀 집중 드릴 시작하기</button>
+      `:`
+        <div class="rndc" style="border-color:var(--pur);background:var(--purs)">
+          <div class="bet" style="margin-bottom:6px"><strong style="font-size:14px;color:var(--pur)">📦 Test ${nextNum} 만들기 (순수 미풀이 전용)</strong><span class="pill u">미풀이 ${uCnt} / 30제</span></div>
+          <div class="ptrk" style="margin-bottom:9px"><div class="pfil" style="width:${Math.min(100,Math.round(uCnt/30*100))}%;background:var(--pur)"></div></div>
+          ${uCnt>=30
+            ?`<button type="button" class="btn bu full" id="bMk30">🆕 Test ${nextNum} 생성 & 바로 응시 (순수 미풀이 30제 · 중복 0%)</button>`
+            :`<div style="font-size:12px;color:var(--sub);margin-bottom:9px">이미 푼 문제가 몰래 섞이지 않도록 순수 미풀이 새 문제로만 30제를 묶습니다.</div>
+              <div class="row">
+                <button type="button" class="btn bp" id="bFillDef" ${qJob.on||rfJob.on?'disabled':''} style="flex:1.5">🤖 모자란 ${need}제 AI로 바로 채우기</button>
+                ${uCnt>=5?`<button type="button" class="btn bo sm" id="bMkMini">미니 Test(${uCnt}제)</button>`:''}
+              </div>`}
+        </div>
+        <div style="font-size:12px;font-weight:800;color:var(--sub);margin:10px 0 7px">📋 회차 목록 (재풀이해도 초면 공식 성적표 보존)</div>
+        ${roundsHtml}
+      `}
+    </div>
+    <div class="card"><div class="bet"><div><div style="font-weight:800;font-size:13.5px">⚡ 10대 전 유형 반사신경 드릴 (총 ${allR().length}장)</div><div style="font-size:11.5px;color:var(--sub)">전접부·콜로케이션·품사·어휘 스와이프 + AI 무한 생성</div></div><button type="button" class="btn bu sm" id="bGoR">⚡ 바로 하기</button></div></div>`;
+
+  document.getElementById('bResS')?.addEventListener('click',resumeSess);
+  document.getElementById('bDisS')?.addEventListener('click',()=>{S.activeSession=null;saveS();render();});
+  root.querySelectorAll('[data-lm]').forEach(b=>b.onclick=()=>{lCfg.mode=b.dataset.lm;render();});
+  root.querySelectorAll('[data-lc]').forEach(b=>b.onclick=()=>{lCfg.cat=b.dataset.lc;render();});
+  root.querySelectorAll('[data-ln]').forEach(b=>b.onclick=()=>{lCfg.cnt=+b.dataset.ln;render();});
+  document.getElementById('tgBlL')?.addEventListener('click',()=>{S.blindMode=!S.blindMode;saveS();render();});
+  document.getElementById('bGoR').onclick=()=>{tab='reflex';updNav();render();};
+  document.getElementById('bGoD')?.addEventListener('click',()=>{
+    const sr=shuf(pool).sort((a,b)=>(!S.history[a.id]?0:(S.history[a.id].lastStatus!=='fast'?1:2))-(!S.history[b.id]?0:(S.history[b.id].lastStatus!=='fast'?1:2)));
+    startQuiz('drill',sr.slice(0,Math.min(lCfg.cnt,sr.length)));
+  });
+  document.getElementById('bMk30')?.addEventListener('click',()=>createMockRound(false));
+  document.getElementById('bMkMini')?.addEventListener('click',()=>createMockRound(true));
+  document.getElementById('bFillDef')?.addEventListener('click',()=>runQFactory('balanced',need,true));
+  root.querySelectorAll('[data-rtake]').forEach(b=>b.onclick=()=>{
+    const r=S.mockRounds.find(x=>x.id===b.dataset.rtake);if(!r)return;
+    const qs=r.qIds.map(qById).filter(Boolean);
+    startQuiz('timeattack',qs,{title:r.title,roundId:r.id});
+  });
+  root.querySelectorAll('[data-rrev]').forEach(b=>b.onclick=()=>{
+    const r=S.mockRounds.find(x=>x.id===b.dataset.rrev);if(!r)return;
+    const qs=r.qIds.map(qById).filter(Boolean);
+    startQuiz('timeattack',qs,{title:r.title,roundId:r.id,reviewOnly:true});
+  });
+}
+
+// ===== 7. TAB 2: ⚡ 반사 (10대 전 유형 스와이프 + AI 반사카드 팩토리) =====
+const stopRT=()=>{clearInterval(rf.tInt);rf.tInt=null;};
+function startRfList(list,spd=rf.spd){
+  stopRT();if(!list.length){toast('훈련할 카드가 없습니다.');return;}
+  rf={on:true,cat:rf.cat,spd,cards:shuf(list).slice(0,Math.min(25,list.length)),idx:0,strk:0,ok:0,miss:[],tInt:null,rem:spd*1000,fb:null};
+  tab='reflex';updNav();render();tickRf();
+}
+function startRf(cat=rf.cat,spd=rf.spd){
+  const all=allR();let pl=all;
+  if(cat==='ai')pl=aiR;else if(cat==='missed')pl=all.filter(c=>S.reflexMissed.includes(c.id));else if(cat!=='all')pl=all.filter(c=>normRCat(c.cat||c.group)===cat);
+  if(!pl.length){toast('해당 조건 카드가 없어 전체로 시작합니다.');pl=all;cat='all';}
+  rf.cat=cat;startRfList(pl,spd);
+}
+function tickRf(){
+  stopRT();if(!rf.on||rf.idx>=rf.cards.length||rf.fb)return;
+  const tot=rf.spd*1000;rf.rem=tot;
+  rf.tInt=setInterval(()=>{
+    rf.rem-=50;const b=document.getElementById('rFil');if(b)b.style.width=`${Math.max(0,(rf.rem/tot)*100)}%`;
+    if(rf.rem<=0)ansRf('TO');
+  },50);
+}
+function ansRf(dir){
+  if(!rf.on||rf.fb||rf.idx>=rf.cards.length)return;
+  stopRT();const c=rf.cards[rf.idx];
+  if(dir===c.correct){
+    rf.ok++;rf.strk++;if(rf.strk>S.reflexBest)S.reflexBest=rf.strk;
+    S.reflexMissed=S.reflexMissed.filter(id=>id!==c.id);saveS();
+    rf.idx++;render();if(rf.idx<rf.cards.length)tickRf();
+  }else{
+    rf.strk=0;rf.miss.push(c.id);if(!S.reflexMissed.includes(c.id))S.reflexMissed.push(c.id);saveS();
+    rf.fb={t:dir==='TO'?`⏱️ 시간 초과! (${rf.spd}초)`:'❌ 오답!',ans:c.correct==='L'?c.left:c.right,ex:c.explain};render();
+  }
+}
+const nextRfFb=()=>{rf.fb=null;rf.idx++;render();if(rf.idx<rf.cards.length)tickRf();};
+
+function normAIR(raw,fbCat='collocation',forceSwap=null){
+  if(!raw||typeof raw!=='object')return null;
+  const pr=String(raw.prompt||'').trim(),sb=String(raw.sub||'').trim(),ex=String(raw.explain||'').trim();
+  let l=String(raw.left||'').trim(),r=String(raw.right||'').trim(),co=String(raw.correct||'').trim().toUpperCase();
+  if(!pr||!sb||!l||!r||!ex||l.toLowerCase()===r.toLowerCase()||(co!=='L'&&co!=='R'))return null;
+  const cat=CMAP[raw.cat]?raw.cat:(CMAP[fbCat]?fbCat:normRCat(raw.group));
+  const doSwap=forceSwap!==null?forceSwap:(Math.random()<.5);
+  if(doSwap){[l,r]=[r,l];co=co==='L'?'R':'L';}
+  return {id:raw.id||('air_'+Date.now()+'_'+Math.random().toString(36).slice(2,6)),cat,prompt:pr,sub:sb,left:l,right:r,correct:co,explain:ex,isAI:true,createdAt:Date.now()};
+}
+
+async function runRfFactory(theme,cnt){
+  if(rfJob.on||qJob.on){toast('이미 AI 백그라운드 생성이 진행 중입니다.');return;}
+  if(!S.apiKey){toast('먼저 [AI·설정]에서 API 키를 연결해 주세요.','설정 이동',()=>{tab='factory';updNav();render();});return;}
+  rfJob={on:true,done:0,tot:cnt};updPill();toast(`⚡ AI 반사카드 ${cnt}장 생성 시작!`);render();
+  const added=[],seen=new Set(allR().map(c=>c.prompt.toLowerCase().trim()));
+  const catListStr=CATEGORIES.map(c=>`${c.id}(${c.name})`).join(', ');
+  try{
+    while(rfJob.done<rfJob.tot&&rfJob.on){
+      const need=Math.min(10,rfJob.tot-rfJob.done);
+      const focus=theme==='balanced'?`evenly across ALL 10 TOEIC Part 5 categories: ${catListStr}`
+        :(theme==='hard'?`850~950 high-difficulty TOEIC Part 5 traps across categories: ${catListStr}`
+        :`100% category "${theme}" (${CMAP[theme]?.name})`);
+      const exList=shuf(Array.from(seen)).slice(0,30).join(', ');
+      const pr=`Generate ${need} brand-new original TOEIC Part 5 2-choice speed flashcards.
+Focus: ${focus}.
+Each object MUST have: "cat" (exact id from [${CATEGORIES.map(c=>c.id).join(',')}]), "prompt" (short English pattern/blank), "sub" (Korean hint/meaning), "left" (choice 1), "right" (choice 2, distinct), "correct" ("L" or "R", 50/50 balanced), "explain" (concise Korean rule).
+Do NOT repeat: ${exList}
+Return ONLY valid JSON array: [{"cat":"pos","prompt":"...","sub":"...","left":"...","right":"...","correct":"L","explain":"..."}]`;
+      let arr=extJSON(await callGem(pr,true));if(!Array.isArray(arr))arr=[arr];
+      let vc=0,lCnt=0,rCnt=0;
+      for(const it of arr){
+        const wantSide=lCnt<=rCnt?'L':'R';
+        const curSide=String(it?.correct||'L').toUpperCase();
+        const cl=normAIR(it,CMAP[theme]?theme:'collocation',curSide!==wantSide);
+        if(cl&&!seen.has(cl.prompt.toLowerCase().trim())){
+          seen.add(cl.prompt.toLowerCase().trim());
+          if(cl.correct==='L')lCnt++;else rCnt++;
+          aiR.unshift(cl);await idbPut('aiReflexCards',cl);added.push(cl);vc++;
+        }
+      }
+      rfJob.done+=Math.max(1,vc);updPill();
+      if(tab==='reflex'&&!rf.on)render();
+      if(rfJob.done<rfJob.tot)await new Promise(r=>setTimeout(r,800));
+    }
+    rfJob.on=false;updPill();
+    if(added.length)toast(`✅ AI 반사카드 ${added.length}장 추가 완료! (총 ${allR().length}장)`,'⚡ 방금 생성된 카드 바로 훈련',()=>startRfList(added,rf.spd));
+    else toast('⚠️ 새 카드를 생성하지 못했습니다. 다시 시도하세요.');
+  }catch(e){rfJob.on=false;updPill();toast(`⚠️ 반사카드 생성 중단: ${e.message.slice(0,65)}`);}
+  if(!rf.on)render();
+}
+
+function renderReflexTab(root){
+  const all=allR(),ac=aiR.length,mc=S.reflexMissed.length;
+  if(!rf.on){
+    const fChips=[
+      {id:'all',l:`전체 (${all.length})`},
+      ...(ac?[{id:'ai',l:`🤖 AI만 (${ac})`}]:[]),
+      ...(mc?[{id:'missed',l:`❌ 틀린 카드 (${mc})`}]:[]),
+      ...CATEGORIES.map(c=>({id:c.id,l:`${c.short} (${all.filter(x=>normRCat(x.cat||x.group)===c.id).length})`}))
+    ];
+    const gChips=[
+      {id:'balanced',l:'⚖️ 10대 유형 균형'},{id:'hard',l:'🔥 850~950 고난도 함정'},
+      ...CATEGORIES.map(c=>({id:c.id,l:c.short}))
+    ];
+    root.innerHTML=`
+      <div class="card">
+        <div class="bet" style="margin-bottom:6px"><h2 class="ctit" style="margin:0">⚡ 10대 전 유형 반사신경 드릴</h2><span class="pill u">총 ${all.length}장</span></div>
+        <p class="csub">내장 50장(10유형×5장) + AI 생성 ${ac}장 · 좌/우 스와이프·버튼·키보드(←/→) 척수반사 훈련</p>
+        <div class="g3" style="margin-bottom:13px">
+          <div class="kpi"><div class="kval">🔥 ${S.reflexBest}</div><div class="klbl">최고 연속 콤보</div></div>
+          <div class="kpi"><div class="kval" style="color:${mc?'var(--red)':'var(--grn)'}">${mc}장</div><div class="klbl">약점 카드</div></div>
+          <div class="kpi"><div class="kval">${all.length}장</div><div class="klbl">내장 50 + AI ${ac}</div></div>
+        </div>
+        <div style="font-size:12px;font-weight:800;color:var(--sub);margin-bottom:6px">훈련 유형 필터</div>
+        <div class="cscr" style="margin-bottom:12px">${fChips.map(c=>`<button type="button" class="chip ${rf.cat===c.id?'active':''}" data-rf="${c.id}">${esc(c.l)}</button>`).join('')}</div>
+        <div style="font-size:12px;font-weight:800;color:var(--sub);margin-bottom:6px">속도 난이도</div>
+        <div class="cscr" style="margin-bottom:14px">${[[2.5,'2.5초 입문'],[2.0,'2.0초 기본'],[1.8,'1.8초 실전'],[1.2,'1.2초 극한']].map(([s,l])=>`<button type="button" class="chip ${rf.spd===s?'active':''}" data-rs="${s}">${l}</button>`).join('')}</div>
+        <button type="button" class="btn bu full" id="bStRf" style="padding:13px">⚡ 25장 스피드 드릴 시작</button>
+      </div>
+      <div class="card" style="border-color:var(--pur)">
+        <div class="bet" style="margin-bottom:6px"><h3 class="ctit" style="margin:0">🤖 AI 반사카드 팩토리 (10대 전 유형)</h3><span class="pill b">AI ${ac}장</span></div>
+        <p class="csub">중복 자동 제거 + 좌/우 정답 50:50 자동 밸런싱으로 전 유형 카드를 무한 확장합니다.</p>
+        <div class="cscr" style="margin-bottom:12px">${gChips.map(c=>`<button type="button" class="chip ${rfGenCat===c.id?'active':''}" data-rg="${c.id}">${esc(c.l)}</button>`).join('')}</div>
+        <div class="row" style="margin-bottom:${ac?11:0}px">
+          <button type="button" class="btn bp" data-rgo="10" ${rfJob.on||qJob.on?'disabled':''} style="flex:1">+10장</button>
+          <button type="button" class="btn bu" data-rgo="20" ${rfJob.on||qJob.on?'disabled':''} style="flex:1">+20장</button>
+          <button type="button" class="btn bs" data-rgo="30" ${rfJob.on||qJob.on?'disabled':''} style="flex:1">+30장</button>
+        </div>
+        ${ac?`<details><summary style="cursor:pointer;font-size:12.5px;font-weight:800;color:var(--sub)">🤖 AI 생성 반사카드 목록 (${ac}장) ▾</summary><div style="margin-top:9px;max-height:240px;overflow-y:auto">${aiR.map(c=>`<div class="rcit"><div style="min-width:0"><div class="row" style="gap:5px"><span class="pill u" style="padding:1px 6px;font-size:10px">${esc(CMAP[normRCat(c.cat||c.group)]?.short||'기타')}</span><strong style="font-size:13px">${esc(c.prompt)}</strong><span style="font-size:11.5px;color:var(--sub)">${esc(c.sub)}</span></div><div style="font-size:11px;color:var(--sub);margin-top:2px">정답: <strong>${esc(c.correct==='L'?c.left:c.right)}</strong> · ${esc(c.explain)}</div></div><button type="button" class="btn bo sm" data-dr="${esc(c.id)}">삭제</button></div>`).join('')}</div></details>`:''}
+      </div>`;
+    root.querySelectorAll('[data-rf]').forEach(b=>b.onclick=()=>{rf.cat=b.dataset.rf;render();});
+    root.querySelectorAll('[data-rs]').forEach(b=>b.onclick=()=>{rf.spd=+b.dataset.rs;render();});
+    document.getElementById('bStRf').onclick=()=>startRf(rf.cat,rf.spd);
+    root.querySelectorAll('[data-rg]').forEach(b=>b.onclick=()=>{rfGenCat=b.dataset.rg;render();});
+    root.querySelectorAll('[data-rgo]').forEach(b=>b.onclick=()=>runRfFactory(rfGenCat,+b.dataset.rgo));
+    root.querySelectorAll('[data-dr]').forEach(b=>b.onclick=async()=>{aiR=aiR.filter(c=>c.id!==b.dataset.dr);await idbDel('aiReflexCards',b.dataset.dr);toast('반사카드 삭제됨');render();});
+    return;
+  }
+  if(rf.idx>=rf.cards.length){
+    const t=rf.cards.length,ac=Math.round(rf.ok/t*100);
+    root.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:36px">⚡</div><h3 style="margin:6px 0">반사신경 드릴 완료!</h3><div class="g2" style="margin:13px 0"><div class="kpi"><div class="kval">${rf.ok}/${t}</div><div class="klbl">정확도 (${ac}%)</div></div><div class="kpi"><div class="kval">🔥 ${S.reflexBest}</div><div class="klbl">최고 콤보</div></div></div><div class="row">${rf.miss.length?`<button type="button" class="btn br" id="bRMs" style="flex:1">❌ 틀린 ${rf.miss.length}장 재도전</button>`:''}<button type="button" class="btn bp" id="bRRe" style="flex:1">🔄 새 25장</button><button type="button" class="btn bo" id="bREx" style="flex:1">목록으로</button></div></div>`;
+    document.getElementById('bRMs')?.addEventListener('click',()=>startRf('missed',rf.spd));
+    document.getElementById('bRRe').onclick=()=>startRf(rf.cat,rf.spd);
+    document.getElementById('bREx').onclick=()=>{rf.on=false;render();};
+    return;
+  }
+  const c=rf.cards[rf.idx],fb=rf.fb,cn=CMAP[normRCat(c.cat||c.group)]?.short||'기타';
+  root.innerHTML=`<div class="card">
+    <div class="bet" style="margin-bottom:11px"><button type="button" class="btn sm bo" id="bSpR">← 종료</button><div class="row"><span class="pill u">${esc(cn)} · ${rf.idx+1}/${rf.cards.length}</span>${c.isAI?'<span class="pill b">🤖 AI</span>':''}</div><span class="pill g">🔥 ${rf.strk}</span></div>
+    <div class="rar">
+      <div class="rbar"><div id="rFil" class="rfil" style="width:${(rf.rem/(rf.spd*1000))*100}%"></div></div>
+      ${fb?`<div class="rcd" style="border-color:var(--red);background:var(--reds)"><div style="font-size:17px;font-weight:900;color:var(--red);margin-bottom:5px">${esc(fb.t)}</div><div style="font-size:19px;font-weight:900;margin-bottom:7px">정답: ${esc(fb.ans)}</div><div style="font-size:13.5px;margin-bottom:14px">💡 ${esc(fb.ex)}</div><button type="button" class="btn bp" id="bNxFb">다음 카드 ▶ (Enter)</button></div>`
+        :`<div id="swCd" class="rcd"><div class="pill">${esc(cn)} · ${rf.spd}초 컷</div><div class="rpr">${esc(c.prompt)}</div><div class="rsb">${esc(c.sub)}</div><div style="font-size:11px;color:var(--mut);margin-top:12px">← 좌/우 스와이프 · 버튼 · 키보드 →</div></div>
+          <div class="rchs"><button type="button" class="rcb L" id="bRL">◀ ${esc(c.left)}</button><button type="button" class="rcb R" id="bRR">${esc(c.right)} ▶</button></div>`}
+    </div>
+  </div>`;
+  document.getElementById('bSpR').onclick=()=>{stopRT();rf.on=false;render();};
+  if(fb)document.getElementById('bNxFb').onclick=nextRfFb;
+  else{
+    document.getElementById('bRL').onclick=()=>ansRf('L');document.getElementById('bRR').onclick=()=>ansRf('R');
+    const sc=document.getElementById('swCd');let sx=null,dx=0;
+    sc.onpointerdown=e=>{sx=e.clientX;dx=0;sc.setPointerCapture(e.pointerId);};
+    sc.onpointermove=e=>{if(sx===null)return;dx=e.clientX-sx;sc.style.transform=`translateX(${dx}px) rotate(${dx*.04}deg)`;sc.classList.toggle('tl',dx<-35);sc.classList.toggle('tr',dx>35);};
+    sc.onpointerup=()=>{if(sx===null)return;const f=dx;sx=null;dx=0;sc.style.transform='';sc.classList.remove('tl','tr');if(f<-55)ansRf('L');else if(f>55)ansRf('R');};
+  }
+}
+
+// ===== 8. TAB 3: 🧠 복습 (SRS + AI 쌍둥이 + 15초 재시험 + 청크장) =====
+async function genTwin(oq){
+  if(!S.apiKey){toast('API 키 미등록 → 보기 셔플로 즉시 복습!');startQuiz('drill',[shufOpts(oq)],{title:'🔀 보기 셔플 복습'});return;}
+  twinId=oq.id;render();
+  try{
+    const pr=`Create ONE brand-new original TOEIC Part 5 question testing the EXACT SAME trap with different business nouns/verbs/context.
+Category:${oq.cat}(${CMAP[oq.cat]?.name}), Trap:${oq.trapType}, Rule:${oq.quickRule}
+Return ONLY valid JSON object:{"cat":"${oq.cat}","isGrammar":${oq.isGrammar},"sentence":"... _____ ...","options":{"A":"...","B":"...","C":"...","D":"..."},"optPos":{"A":"품사","B":"품사","C":"품사","D":"품사"},"optMeanings":{"A":"뜻","B":"뜻","C":"뜻","D":"뜻"},"optReasons":{"A":"근거","B":"근거","C":"근거","D":"근거"},"answer":"A","quickRule":"...","approach":"...","tip":"...","trapType":"${oq.trapType}","collocation":{"phrase":"...","meaning":"..."},"chunks":[{"text":"...","ko":"...","role":"S|V|O|C|CLUE|MOD","tip":"...","isBlank":false}]}`;
+    const tw=normAIQ(extJSON(await callGem(pr,true)),oq.cat);
+    if(!tw)throw new Error('무결성 검증 실패');
+    tw.id='twin_'+Date.now();tw.origId=oq.id;tw._twin=true;twinId=null;
+    startQuiz('drill',[tw],{title:'🧬 AI 쌍둥이 변형'});
+  }catch(e){twinId=null;toast(`AI 쌍둥이 실패(${e.message.slice(0,26)}) → 셔플 복습!`);startQuiz('drill',[shufOpts(oq)],{title:'🔀 보기 셔플 복습'});}
+}
+
+function renderSrsTab(root){
+  const now=Date.now(),ent=Object.entries(S.srsMap).map(([id,info])=>({id,info,q:qById(id)})).filter(x=>x.q).sort((a,b)=>a.info.nextDue-b.info.nextDue);
+  const due=ent.filter(x=>x.info.stage<4&&x.info.nextDue<=now),stl=['오늘 복습','1일차','3일차','7일차','마스터'];
+  root.innerHTML=`<div class="seg" style="margin-bottom:13px"><button type="button" class="${srsTab==='review'?'active':''}" data-st="review">🔄 SRS 오답·지연 (${ent.length})</button><button type="button" class="${srsTab==='chunks'?'active':''}" data-st="chunks">📝 내 청크장 (${S.savedChunks.length})</button></div><div id="srsB"></div>`;
+  root.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{srsTab=b.dataset.st;render();});
+  const body=document.getElementById('srsB');
+  if(srsTab==='review'){
+    const qm={};
+    const lh=ent.length?ent.map(({id,info,q})=>{
+      const isD=info.stage<4&&info.nextDue<=now,dd=Math.max(1,Math.ceil((info.nextDue-now)/86400000));
+      const pl=info.stage>=4?'<span class="pill g">🏆 마스터</span>':(isD?'<span class="pill r">🔔 오늘 복습</span>':`<span class="pill">D-${dd}(${stl[info.stage]})</span>`);
+      const op=srsExp===id,h=S.history[id]||{};qm[`sr_${id}`]=q;
+      return `<div class="card" style="padding:12px"><div class="bet" style="margin-bottom:5px"><div class="row">${pl}<span class="pill">${esc(CMAP[q.cat]?.short||q.cat)}</span><span class="pill a">${esc(q.trapType||'오답')}</span></div><span style="font-size:11.5px;color:var(--sub)">${info.wrongCount}회 · ${h.lastSec||'-'}초</span></div><div style="font-size:13.5px;font-weight:700;margin-bottom:9px">${esc(q.sentence)}</div><div class="row"><button type="button" class="btn sm bu" data-tw="${id}" ${twinId===id?'disabled':''}>${twinId===id?'⏳ 생성중...':'🧬 AI 쌍둥이'}</button><button type="button" class="btn sm bs" data-sh="${id}">🔀 셔플 재도전</button><button type="button" class="btn sm bo" data-se="${id}">${op?'접기 ▴':'4블록 해설 ▾'}</button></div>${op?expHTML(q,h.lastPick||'',h.lastSec||21,`sr_${id}`):''}</div>`;
+    }).join(''):'<div class="card" style="text-align:center;padding:30px 14px"><div style="font-size:30px">✨</div><div style="font-weight:800;margin-top:6px">오답·지연 문제가 없습니다</div><p class="csub" style="margin:4px 0 0">틀리거나 20초 초과한 문제가 자동 등록됩니다.</p></div>';
+    body.innerHTML=`<div class="card"><h3 class="ctit">🧠 망각곡선(1·3·7·14일) 복습 큐</h3><p class="csub">오늘 복습 대상: <strong>${due.length}제</strong> · API 연결 시 쌍둥이 변형, 미연결 시 보기 셔플</p><button type="button" class="btn br full" id="bR15" ${ent.length?'':'disabled'}>⚡ 15초 백지 재시험 (${Math.min(15,due.length||ent.length)}제)</button></div>${lh}`;
+    document.getElementById('bR15')?.addEventListener('click',()=>{const src=due.length?due:ent;startQuiz('retest15',shuf(src).slice(0,15).map(x=>shufOpts(x.q)),{title:'⚡ 15초 백지 재시험'});});
+    body.querySelectorAll('[data-tw]').forEach(b=>b.onclick=()=>{const q=qById(b.dataset.tw);if(q)genTwin(q);});
+    body.querySelectorAll('[data-sh]').forEach(b=>b.onclick=()=>{const q=qById(b.dataset.sh);if(q)startQuiz('drill',[shufOpts(q)],{title:'🔀 셔플 복습'});});
+    body.querySelectorAll('[data-se]').forEach(b=>b.onclick=()=>{srsExp=srsExp===b.dataset.se?null:b.dataset.se;render();});
+    bindExp(body,qm);
+  }else{
+    body.innerHTML=`<div class="card"><div class="bet"><div><h3 class="ctit" style="margin:0">📝 내 청크 · 콜로케이션장</h3></div><label class="sw-w" id="tgHK"><span>뜻 가리기</span><span class="sw ${hideKo?'on':''}"></span></label></div></div>${S.savedChunks.length?S.savedChunks.map((c,i)=>`<div class="card" style="padding:12px;margin-bottom:8px"><div class="bet"><div style="font-size:15.5px;font-weight:900;color:var(--pri)">${esc(c.phrase)}</div><button type="button" class="btn sm bo" data-dc="${i}">삭제</button></div><div class="${hideKo?'bko':''}" data-rk style="font-size:13.5px;font-weight:700;margin-top:4px">${esc(c.meaning)}</div>${c.tip?`<div style="font-size:11.5px;color:var(--sub);margin-top:3px">💡 ${esc(c.tip)}</div>`:''}</div>`).join(''):'<div class="card" style="text-align:center;padding:30px 14px"><div style="font-size:30px">🔖</div><div style="font-weight:800;margin-top:6px">저장된 청크가 없습니다</div></div>'}`;
+    document.getElementById('tgHK').onclick=()=>{hideKo=!hideKo;render();};
+    body.querySelectorAll('[data-rk]').forEach(e=>e.onclick=()=>e.classList.toggle('rev'));
+    body.querySelectorAll('[data-dc]').forEach(b=>b.onclick=()=>{S.savedChunks.splice(+b.dataset.dc,1);saveS();render();});
+  }
+}
+
+// ===== 9. TAB 4: 📊 진단 (실전 회차 공식 성적표 + 시간 도둑 정밀 진단) =====
+const TRAPS={'형용사 vs 부사 혼동':'완전절 끝·동사 수식은 부사(-ly), 관사+명사 사이·be 뒤는 형용사!','전치사 vs 접속사 혼동':'빈칸 뒤 동사 유무부터 확인! 동사 있으면 접속사, 명사구면 전치사.','수일치 함정':'A of B에서 of 전치사구 삭제! Each/One of+복수명사=단수동사.','능동 vs 수동태':'타동사 빈칸 뒤 목적어 없이 전치사(by/in/for/to)면 95% 수동태.','분사 ing/ed 구분':'명사 뒤 분사: 목적어 있으면 -ing, 전치사면 -ed. 감정분사 사람=-ed.','to부정사 vs 동명사':'agree/decide/plan + to V vs recommend/suggest/consider/avoid + -ing.','시제 일치 오류':'Since+과거=현재완료, By the time+현재=미래완료(will have p.p.).','콜로케이션 미숙':'in accordance with / eligible for+명사 / on a regular basis 1초 반사!','대명사 격 오류':'완전절 끝 강조=재귀대명사, 소유격+명사 vs 소유대명사 단독.','관계대명사 격 오류':'콤마 뒤 that 절대 불가(which), 무관사 단수명사 앞은 whose.','비교·수량 호응':'비교급 앞 very 절대 불가(much/even/far), every/each/another+단수!','문맥 어휘 함정':'동사+목적어 짝꿍(streamline processing, raise concern, allocate funds) 포착!','자/타동사 전치사 함정':'comply with/adhere to/abide by(자동사) vs follow/obey(타동사)!'};
+
+function renderDiagTab(root){
+  ensureRound1();
+  const logs=S.timeLogs,tot=logs.length,acc=tot?Math.round(logs.filter(l=>l.ok).length/tot*100):0;
+  const avg=tot?logs.reduce((s,l)=>s+l.sec,0)/tot:0,e30=Math.round(avg*30);
+  const cSt=CATEGORIES.map(c=>{
+    const cl=logs.filter(l=>l.cat===c.id),n=cl.length;
+    const ca=n?Math.round(cl.filter(l=>l.ok).length/n*100):null,cv=n?cl.reduce((s,l)=>s+l.sec,0)/n:null;
+    return {...c,n,acc:ca,avg:cv,th:n?((cv-15)*1.5+(100-ca)*.4):-999};
+  }).sort((a,b)=>b.th-a.th);
+  const w=cSt.find(c=>c.n>0);
+  const sim=(w&&w.avg>15)?`<div class="dal err" style="margin:0 0 13px"><div style="font-weight:900;font-size:13.5px;margin-bottom:3px">🚨 최우선 시간 도둑: [${esc(w.name)}]</div><div>평균 <strong>${w.avg.toFixed(1)}초</strong> · 정답률 <strong>${w.acc}%</strong> (${w.n}회). 15초로 줄이면 30제 기준 약 <strong>${fmtT(Math.round((w.avg-15)*4.5))} 단축</strong>!</div><button type="button" class="btn br sm" id="bDrW" style="margin-top:7px">🎯 ${esc(w.short)} 바로 집중 드릴</button></div>`:'';
+  const topT=Object.entries(S.trapCounts).sort((a,b)=>b[1]-a[1]).slice(0,5);
+
+  const rRows=S.mockRounds.map(r=>{
+    const sc=S.roundScores[r.id],f=sc?.first;
+    return `<tr><td><strong>Test ${r.num}</strong></td><td>${f?`<strong>${f.ok}/${f.total}</strong> (${Math.round(f.ok/f.total*100)}%)`:'-'}</td><td>${f?fmtT(f.sec):'-'}</td><td>${f?(f.pass?'<span class="pill g">통과</span>':'<span class="pill r">미달</span>'):'<span class="pill">미응시</span>'}</td><td>${sc?.attempts>1?`${sc.bestOk}/${f.total} (${sc.attempts}회)`:'-'}</td></tr>`;
+  }).join('');
+
+  root.innerHTML=`
+    <div class="card">
+      <h2 class="ctit">🏆 실전 회차별 공식 성적 추이표</h2>
+      <p class="csub">재풀이를 해도 최초 초면 성적(11:00 · 85% 기준)이 보존되어 진짜 실력 상승을 추적합니다.</p>
+      <div class="twrp"><table class="dtbl"><thead><tr><th>회차</th><th>초면 공식</th><th>소요시간</th><th>11분 컷</th><th>재풀이 최고</th></tr></thead><tbody>${rRows}</tbody></table></div>
+    </div>
+    <div class="card">
+      <h2 class="ctit">📊 시간 도둑 정밀 진단</h2>
+      <div class="g4" style="margin-bottom:13px">
+        <div class="kpi"><div class="kval">${tot}</div><div class="klbl">누적 풀이</div></div>
+        <div class="kpi"><div class="kval" style="color:${acc>=85?'var(--grn)':'var(--pri)'}">${acc}%</div><div class="klbl">정답률(85%)</div></div>
+        <div class="kpi"><div class="kval">${avg.toFixed(1)}초</div><div class="klbl">평균(20초)</div></div>
+        <div class="kpi"><div class="kval" style="color:${tot&&e30<=660?'var(--grn)':'var(--red)'}">${tot?fmtT(e30):'--:--'}</div><div class="klbl">30제 환산(11:00)</div></div>
+      </div>
+      ${sim}
+      <div class="twrp"><table class="dtbl"><thead><tr><th>유형</th><th>풀이</th><th>평균</th><th>정답률</th><th>상태</th></tr></thead><tbody>${cSt.map(c=>{
+        const st=!c.n?'<span class="pill">미풀이</span>':(c.avg>22||c.acc<75?'<span class="pill r">시간도둑</span>':(c.avg<=18&&c.acc>=85?'<span class="pill g">안정권</span>':'<span class="pill a">보완</span>'));
+        return `<tr><td><strong>${esc(c.name)}</strong></td><td>${c.n}</td><td style="font-weight:800;color:${c.avg&&c.avg>22?'var(--red)':'inherit'}">${c.avg?c.avg.toFixed(1)+'초':'-'}</td><td>${c.acc!==null?c.acc+'%':'-'}</td><td>${st}</td></tr>`;
+      }).join('')}</tbody></table></div>
+    </div>
+    <div class="card">
+      <h3 class="ctit">🪪 고질적 함정 TOP 5 & 시험 직전 1분 요약</h3>
+      ${topT.length?topT.map(([t,n],i)=>`<div style="padding:9px 11px;border-radius:11px;background:var(--card2);border:1px solid var(--bd);margin-bottom:7px"><div class="bet" style="margin-bottom:3px"><strong>${i+1}. ${esc(t)}</strong><span class="pill r">지수 ${n}</span></div><div style="font-size:12px;color:var(--sub)">💡 ${esc(TRAPS[t]||'빈칸 앞뒤 구조와 짝꿍 전치사/수일치를 먼저 확인하세요.')}</div></div>`).join(''):'<p class="csub" style="margin:0">문제를 풀면 원이님이 자주 낚이는 함정 TOP 5가 자동 집계됩니다.</p>'}
+    </div>`;
+  document.getElementById('bDrW')?.addEventListener('click',()=>startQuiz('drill',shuf(allQ().filter(q=>q.cat===w.id)),{title:`🎯 ${w.short} 집중 처방`}));
+}
+
+// ===== 10. GEMINI API ENGINE (12s TIMEOUT + LIVE CONSOLE + 404/429 SKIP + AUTO-HEAL) =====
+const aUrl=(p,k,m)=>`https://generativelanguage.googleapis.com/v1beta/${p}`+(m==='query'?`?key=${encodeURIComponent(k)}`:'');
+const aHdr=(k,m,b)=>{const h={};if(b)h['Content-Type']='application/json';if(m==='header')h['x-goog-api-key']=k;return h;};
+
+async function fetchTO(url,opt,ms=12000){
+  const ct=new AbortController(),id=setTimeout(()=>ct.abort(),ms);
+  try{return await fetch(url,{...opt,signal:ct.signal});}
+  catch(e){if(e?.name==='AbortError')throw new Error('요청 시간 초과(12초)');throw e;}
+  finally{clearTimeout(id);}
+}
+
+function diagErr(st,raw){
+  if(st===400)return '요청 형식 또는 API 키 문자열 오류입니다. 공백·복사 누락을 확인하세요.';
+  if(st===401||st===403)return '권한 거부(삭제·제한된 키 또는 AI Studio 활성화/인증 필요)입니다.';
+  if(st===404)return '모델이 지원 종료되었거나 키에서 접근 불가합니다. 다른 모델을 선택하세요.';
+  if(st===429)return '무료 티어 호출 한도 초과입니다. 1분 후 다시 시도하거나 flash-lite를 선택하세요.';
+  if(st===0)return '오프라인이거나 네트워크에서 구글 API 접근이 차단되었습니다.';
+  return raw||'알 수 없는 오류';
+}
+
+function mPrio(n){
+  const s=n.toLowerCase();
+  if(s==='gemini-2.5-flash')return 999;
+  if(s==='gemini-flash-latest')return 1;if(s==='gemini-3-flash-preview')return 2;if(s==='gemini-3.0-flash')return 3;
+  if(s.startsWith('gemini-3')&&s.includes('flash'))return 4;if(s==='gemini-2.5-flash-lite')return 5;
+  if(s==='gemini-2.0-flash')return 6;if(s==='gemini-2.0-flash-lite')return 7;if(s==='gemini-1.5-flash')return 8;
+  if(s.includes('flash-lite'))return 12;if(s.includes('flash'))return 15;if(s.includes('pro'))return 20;return 40;
+}
+const exclM=n=>/(embedding|imagen|veo|tts|audio|aqa|robotics|computer-use|learnlm|vision|gemma|bison)/i.test(n);
+
+function addLog(tx,tp='info'){
+  apiLogs.push({tx,tp});
+  const bx=document.getElementById('dCon');
+  if(bx){const d=document.createElement('div');d.className=`ln ${tp}`;d.textContent=tx;bx.appendChild(d);bx.scrollTop=bx.scrollHeight;}
+}
+
+async function testApi(rawKey,silent=false){
+  const key=String(rawKey||'').trim();
+  apiBusy=true;apiLogs=[];apiRes=null;
+  if(!silent){toast('⏳ 사용 가능한 최신 Gemini 모델 탐색 중...');if(tab==='factory')render();}
+  try{
+    if(!key){addLog('❌ API 키가 비어 있습니다.','err');apiRes={ok:false,st:400,raw:'Empty',ko:'API 키를 입력하세요.'};return apiRes;}
+    const modes=key.startsWith('AQ.')?['header','query']:['query','header'];
+    addLog(`🔑 키 감지: ${key.startsWith('AQ.')?'AQ.(신형)':'AIza/표준'} → 우선 인증: ${modes[0]}`,'info');
+    let disc=[],lMode=null,lErr=null;
+    for(const m of modes){
+      addLog(`🔍 모델 목록 조회 (${m})...`,'info');
+      try{
+        const rp=await fetchTO(aUrl('models',key,m),{method:'GET',headers:aHdr(key,m,false)},12000);
+        const dt=await rp.json().catch(()=>({}));
+        if(rp.ok&&Array.isArray(dt.models)){
+          disc=dt.models.filter(x=>x.supportedGenerationMethods?.includes('generateContent')).map(x=>String(x.name||'').replace(/^models\//,'')).filter(x=>x.startsWith('gemini')&&!exclM(x));
+          lMode=m;addLog(`📋 후보 모델 ${disc.length}종 발견 (${m} 성공)`,'ok');break;
+        }
+        const em=dt?.error?.message||`HTTP ${rp.status}`;lErr={st:rp.status,raw:em};
+        addLog(`⚠️ 목록 실패 (${m}, HTTP ${rp.status}): ${em.slice(0,80)}`,'skip');
+      }catch(e){lErr={st:0,raw:e.message};addLog(`⚠️ 네트워크 오류 (${m}): ${e.message}`,'skip');}
+    }
+    const cands=Array.from(new Set([...disc,...REC_MODELS])).sort((a,b)=>mPrio(a)-mPrio(b)).slice(0,12);
+    addLog(`🚀 최대 ${cands.length}개 모델 순차 테스트 시작...`,'info');
+    const body=JSON.stringify({contents:[{parts:[{text:'OK'}]}],generationConfig:{maxOutputTokens:8}});
+    const tModes=lMode?[lMode]:modes;let err=lErr||{st:0,raw:'연결 가능한 모델 없음'};
+    for(let i=0;i<cands.length;i++){
+      const md=cands[i];let authFail=false;
+      for(const m of tModes){
+        addLog(`🧪 [${i+1}/${cands.length}] ${md} (${m})...`,'info');
+        try{
+          const rp=await fetchTO(aUrl(`models/${md}:generateContent`,key,m),{method:'POST',headers:aHdr(key,m,true),body},12000);
+          const dt=await rp.json().catch(()=>({}));
+          if(rp.ok){
+            const list=Array.from(new Set([md,...disc,...REC_MODELS])).sort((a,b)=>mPrio(a)-mPrio(b));
+            S.apiKey=key;S.apiModel=md;S.apiAuthMode=m;S.availableModels=list;await saveS();
+            addLog(`✅ 연결 성공! 모델: ${md} (${m})`,'ok');
+            apiRes={ok:true,md,m,cnt:list.length};
+            if(!silent)toast(`✅ 연결 성공! (${md})`);
+            return apiRes;
+          }
+          const rm=dt?.error?.message||`HTTP ${rp.status}`;err={st:rp.status,raw:rm};
+          if(rp.status===404||(rp.status===400&&/model|not found|no longer|deprecated|available|supported/i.test(rm))){addLog(`⏭️ ${md} 건너뜀 (HTTP ${rp.status})`,'skip');break;}
+          if(rp.status===429){addLog(`⚠️ ${md} 한도초과(429) — 다음 모델 시도`,'skip');break;}
+          if(rp.status===401||rp.status===403||rp.status===400){addLog(`❌ ${md} 인증/오류(${rp.status}): ${rm.slice(0,70)}`,'err');if(m===tModes[tModes.length-1])authFail=true;continue;}
+          addLog(`⏭️ ${md} 오류(${rp.status}) — 다음 모델`,'skip');break;
+        }catch(e){err={st:0,raw:e.message};addLog(`⚠️ ${md} 시간초과/네트워크: ${e.message}`,'skip');}
+      }
+      if(authFail&&(err.st===401||err.st===403)){addLog('⛔ API 키 인증 거부로 중단.','err');break;}
+    }
+    apiRes={ok:false,st:err.st,raw:err.raw,ko:diagErr(err.st,err.raw)};
+    if(!silent)toast(`❌ 연결 실패 (HTTP ${err.st})`);
+    return apiRes;
+  }finally{apiBusy=false;if(!silent&&tab==='factory')render();}
+}
+
+async function callGem(prompt,jsonM=true,retried=false){
+  if(!S.apiKey)throw new Error('API 키 미등록');
+  if(!S.apiModel||S.apiModel==='gemini-2.5-flash'){S.apiModel='gemini-flash-latest';await saveS();}
+  const rp=await fetchTO(aUrl(`models/${S.apiModel}:generateContent`,S.apiKey,S.apiAuthMode),{
+    method:'POST',headers:aHdr(S.apiKey,S.apiAuthMode,true),
+    body:JSON.stringify({contents:[{parts:[{text:prompt}]}],generationConfig:{temperature:.7,...(jsonM?{responseMimeType:'application/json'}:{})}})
+  },30000);
+  const dt=await rp.json().catch(()=>({}));
+  if(!rp.ok){
+    const msg=dt?.error?.message||rp.statusText||`HTTP ${rp.status}`;
+    if((rp.status===404||(rp.status===400&&/model|not found|no longer|deprecated|available/i.test(msg)))&&!retried){
+      const h=await testApi(S.apiKey,true);
+      if(h.ok){toast(`🔄 지원 종료 모델 감지 → ${h.md} 자동 전환!`);if(tab==='factory')render();return callGem(prompt,jsonM,true);}
+    }
+    throw new Error(`HTTP ${rp.status}: ${msg}`);
+  }
+  const tx=dt?.candidates?.[0]?.content?.parts?.[0]?.text||'';
+  if(!tx)throw new Error('빈 응답');
+  return tx;
+}
+
+function extJSON(t){
+  const c=t.replace(/```json\s*/gi,'').replace(/```\s*/g,'').trim();
+  try{return JSON.parse(c);}catch(_){}
+  const a=c.match(/\[[\s\S]*\]/);if(a)return JSON.parse(a[0]);
+  const o=c.match(/\{[\s\S]*\}/);if(o)return JSON.parse(o[0]);
+  throw new Error('JSON 파싱 실패');
+}
+
+function normAIQ(raw,fb='pos'){
+  if(!raw||typeof raw!=='object')return null;
+  const s=String(raw.sentence||'').trim();if(!/_{3,}/.test(s))return null;
+  const ns=s.replace(/_{3,}/g,'_____'),o=raw.options||{},ks=['A','B','C','D'];
+  if(!ks.every(k=>typeof o[k]==='string'&&o[k].trim()))return null;
+  if(new Set(ks.map(k=>o[k].trim().toLowerCase())).size<4)return null;
+  const ans=String(raw.answer||'').trim().toUpperCase();if(!ks.includes(ans))return null;
+  const cat=CMAP[raw.cat]?raw.cat:fb,isG=typeof raw.isGrammar==='boolean'?raw.isGrammar:!!CMAP[cat]?.g;
+  let ch=Array.isArray(raw.chunks)?raw.chunks.filter(c=>c&&c.text&&c.ko):[];
+  if(ch.length<2)ch=[{text:ns.replace('_____',o[ans]),ko:raw.quickRule||'전체 해석',role:'CLUE',tip:raw.tip||'',isBlank:true}];
+  return {
+    id:raw.id||('ai_'+Date.now()+'_'+Math.random().toString(36).slice(2,6)),cat,isGrammar:isG,sentence:ns,
+    options:{A:o.A.trim(),B:o.B.trim(),C:o.C.trim(),D:o.D.trim()},
+    optPos:raw.optPos||{A:'',B:'',C:'',D:''},optMeanings:raw.optMeanings||{A:'',B:'',C:'',D:''},optReasons:raw.optReasons||{A:'',B:'',C:'',D:''},
+    answer:ans,quickRule:String(raw.quickRule||'빈칸 앞뒤 핵심 단서를 확인하세요.'),approach:String(raw.approach||'1) 보기 → 2) 앞뒤 단서 → 3) 정답'),
+    tip:String(raw.tip||'핵심 청크를 묶어 암기하세요.'),trapType:String(raw.trapType||CMAP[cat]?.name||'기타 패턴'),
+    collocation:raw.collocation?.phrase?raw.collocation:{phrase:o[ans],meaning:raw.optMeanings?.[ans]||''},
+    chunks:ch.map(c=>({text:String(c.text),ko:String(c.ko),role:['S','V','O','C','CLUE','MOD'].includes(c.role)?c.role:'MOD',tip:String(c.tip||''),isBlank:!!c.isBlank})),
+    createdAt:Date.now()
+  };
+}
+
+// ===== 11. BACKGROUND AI QUESTION FACTORY & TAB 5 (AI·설정 + 2파일 PWA 다운로드) =====
+function updPill(){
+  const p=document.getElementById('aiPill'),t=document.getElementById('aiPillTx');
+  if(qJob.on){p.classList.add('show');t.textContent=`🤖 AI 문제 생성 중 (${qJob.done}/${qJob.tot})`;}
+  else if(rfJob.on){p.classList.add('show');t.textContent=`⚡ AI 반사카드 생성 중 (${rfJob.done}/${rfJob.tot})`;}
+  else p.classList.remove('show');
+}
+
+async function runQFactory(catId,cnt,forRound=false){
+  if(qJob.on||rfJob.on){toast('이미 백그라운드 생성이 진행 중입니다.');return;}
+  if(!S.apiKey){toast('먼저 [AI·설정]에서 개인 API 키를 연결해 주세요.','설정 이동',()=>{tab='factory';updNav();render();});return;}
+  qJob={on:true,done:0,tot:cnt};updPill();
+  toast(`🤖 AI ${cnt}문제 백그라운드 생성 시작! 다른 탭에서 계속 공부하세요.`);render();
+  const added=[];
+  try{
+    while(qJob.done<qJob.tot&&qJob.on){
+      const need=Math.min(5,qJob.tot-qJob.done);
+      let tc=catId;
+      if(catId==='balanced'){
+        const aq=allQ();
+        tc=[...CATEGORIES].sort((a,b)=>aq.filter(q=>q.cat===a.id).length-aq.filter(q=>q.cat===b.id).length)[0].id;
+      }
+      const ci=CMAP[tc];
+      const pr=`Generate ${need} brand-new 100% original TOEIC Part 5 questions for "${ci.id}" (${ci.name}), 850~950 level.
+Rules: 1 unambiguous answer, sentence contains "_____", 4 distinct options A~D, multi-word phrase chunks (never split idioms), Korean optPos/optMeanings/optReasons/quickRule/approach/tip/trapType/collocation.
+Return ONLY valid JSON array:[{"cat":"${ci.id}","isGrammar":${ci.g},"sentence":"... _____ ...","options":{"A":"...","B":"...","C":"...","D":"..."},"optPos":{"A":"...","B":"...","C":"...","D":"..."},"optMeanings":{"A":"...","B":"...","C":"...","D":"..."},"optReasons":{"A":"...","B":"...","C":"...","D":"..."},"answer":"A","quickRule":"...","approach":"...","tip":"...","trapType":"...","collocation":{"phrase":"...","meaning":"..."},"chunks":[{"text":"...","ko":"...","role":"S","tip":"...","isBlank":false}]}]`;
+      let arr=extJSON(await callGem(pr,true));if(!Array.isArray(arr))arr=[arr];
+      if(S.aiSecondCheck&&arr.length){
+        try{const au=extJSON(await callGem(`Audit this TOEIC Part 5 JSON array. Fix or drop double-answer/grammar errors. Return ONLY valid JSON array:\n${JSON.stringify(arr)}`,true));if(Array.isArray(au)&&au.length)arr=au;}catch(_){}
+      }
+      let vc=0;
+      for(const it of arr){
+        const cl=normAIQ(it,tc);
+        if(cl&&!allQ().some(x=>x.sentence.toLowerCase()===cl.sentence.toLowerCase())){aiQ.push(cl);await idbPut('aiQuestions',cl);added.push(cl);vc++;}
+      }
+      qJob.done+=Math.max(1,vc);updPill();
+      if(tab==='factory'||(tab==='quiz'&&!quiz))render();
+      if(qJob.done<qJob.tot)await new Promise(r=>setTimeout(r,900));
+    }
+    qJob.on=false;updPill();
+    if(added.length){
+      if(forRound&&getUnseenRoundPool().length>=30){
+        toast(`✅ 미풀이 30제 충전 완료! 새 회차를 바로 열 수 있습니다.`,'🆕 새 회차 생성·응시',()=>createMockRound(false));
+      }else{
+        toast(`✅ AI ${added.length}문제 생성 완료!`,'지금 바로 풀기',()=>startQuiz('drill',added,{title:`🤖 AI 신규 ${added.length}제`}));
+      }
+    }
+  }catch(e){qJob.on=false;updPill();toast(`⚠️ AI 생성 중단: ${e.message.slice(0,70)}`);}
+  render();
+}
+
+function dlFile(name,content,mime){
+  const u=URL.createObjectURL(new Blob([content],{type:mime})),a=document.createElement('a');
+  a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+}
+
+function dlIndex(){
+  const cl=document.documentElement.cloneNode(true);
+  cl.removeAttribute('data-theme');cl.querySelectorAll('[data-rt="1"]').forEach(e=>e.remove());
+  const ap=cl.querySelector('#app');if(ap)ap.innerHTML='<div class="card" style="text-align:center;padding:30px 14px"><div style="font-size:26px">⚡</div><div style="font-weight:800;margin-top:6px">v10.3 Final 로딩 중...</div></div>';
+  ['cBg','pOv','aiPill','tst'].forEach(id=>cl.querySelector('#'+id)?.classList.remove('show'));
+  const cp=cl.querySelector('#cPop');if(cp)cp.innerHTML='';
+  const ob=cl.querySelector('#offlineBadge');if(ob){ob.textContent='💾 DB';ob.classList.remove('ok');}
+  const sb=cl.querySelector('#srsBdg');if(sb){sb.textContent='0';sb.classList.add('hidden');}
+  dlFile('index.html','<!DOCTYPE html>\n'+cl.outerHTML,'text/html;charset=utf-8');
+  toast('✅ index.html (v10.3 Final) 다운로드 완료! (API 키 미포함)');
+}
+
+function dlSw(){
+  const sw=`// TOEIC Part 5 Master v10.3 Final - Offline Service Worker
+const CACHE_NAME = 'toeic-p5-master-v10-3-final';
+const ASSETS = ['./', './index.html'];
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(CACHE_NAME).then(c => Promise.all(ASSETS.map(u => c.add(new Request(u, {cache:'reload'})).catch(() => null)))).then(() => self.skipWaiting()));
+});
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET') return;
+  const u = new URL(e.request.url);
+  if (u.hostname.includes('googleapis.com')) return;
+  if (u.origin === self.location.origin) {
+    e.respondWith(caches.match(e.request, {ignoreSearch:true}).then(cached => {
+      if (cached) {
+        fetch(e.request).then(f => { if (f && f.ok && f.type === 'basic') caches.open(CACHE_NAME).then(c => c.put(e.request, f.clone())); }).catch(() => {});
+        return cached;
+      }
+      return fetch(e.request).then(r => { if (r && r.ok && r.type === 'basic') caches.open(CACHE_NAME).then(c => c.put(e.request, r.clone())); return r; })
+        .catch(() => e.request.mode === 'navigate' ? caches.match('./index.html') : new Response('Offline', {status:503}));
+    }));
+  }
+});`;
+  dlFile('sw.js',sw,'application/javascript;charset=utf-8');
+  toast('✅ sw.js (v10.3 캐시 갱신판) 다운로드 완료! index.html과 함께 올리세요.');
+}
+
+function renderFactoryTab(root){
+  const aq=allQ(),tot=aq.length,pct=Math.min(100,Math.round(tot/10));
+  const bars=CATEGORIES.map(c=>{const n=aq.filter(q=>q.cat===c.id).length;return `<div style="margin-bottom:6px"><div class="bet" style="font-size:11.5px;font-weight:700;margin-bottom:2px"><span>${esc(c.name)}</span><span>${n}/100</span></div><div class="ptrk" style="height:6px"><div class="pfil" style="width:${Math.min(100,n)}%"></div></div></div>`;}).join('');
+  const mOpts=Array.from(new Set([S.apiModel,...(S.availableModels||[]),...REC_MODELS])).filter(Boolean);
+
+  root.innerHTML=`
+    <div class="card">
+      <div class="bet" style="margin-bottom:6px"><h2 class="ctit" style="margin:0">🏭 AI 1,000제 백그라운드 팩토리</h2><span class="pill b">${tot} / 1,000제</span></div>
+      <p class="csub">내장 30제 + AI ${aiQ.length}제 (미풀이 대기 ${getUnseenRoundPool().length}제 · 백그라운드 생성 중 다른 탭 풀이 가능)</p>
+      <div class="ptrk" style="margin-bottom:12px"><div class="pfil" style="width:${pct}%"></div></div>
+      <div class="cscr" style="margin-bottom:11px">
+        <button type="button" class="chip ${fCat==='balanced'?'active':''}" data-fc="balanced">⚖️ 전체 균형 채우기</button>
+        ${CATEGORIES.map(c=>`<button type="button" class="chip ${fCat===c.id?'active':''}" data-fc="${c.id}">${esc(c.short)}</button>`).join('')}
+      </div>
+      <div class="bet" style="padding:9px 11px;border-radius:11px;background:var(--card2);border:1px solid var(--bd);margin-bottom:11px">
+        <div><div style="font-size:12.5px;font-weight:800">🔍 AI 2차 정밀 검수 (선택)</div><div style="font-size:11px;color:var(--sub)">기본 코드 무결성 검증 상시 ON · 2차 AI 검수는 호출 2배 소모</div></div>
+        <label class="sw-w" id="tgAu"><span class="sw ${S.aiSecondCheck?'on':''}"></span></label>
+      </div>
+      <div class="g4" style="margin-bottom:12px">
+        ${[5,10,20,30].map((n,i)=>`<button type="button" class="btn ${['bp','bu','bs','bg'][i]} sm" data-fg="${n}" ${qJob.on||rfJob.on?'disabled':''}>+${n}제</button>`).join('')}
+      </div>
+      <details><summary style="cursor:pointer;font-size:12.5px;font-weight:800;color:var(--sub)">유형별 100제 축적 현황 ▾</summary><div style="margin-top:9px">${bars}</div></details>
+    </div>
+
+    <div class="card">
+      <div class="bet" style="margin-bottom:6px"><h3 class="ctit" style="margin:0">🔑 개인 Gemini API 키 설정</h3>${S.apiKey?`<span class="pill g">✓ ${esc(S.apiModel)}</span>`:'<span class="pill">미등록</span>'}</div>
+      <p class="csub">신형 <code>AQ.</code> · 구형 <code>AIza...</code> 이중 인증 + 12초 타임아웃 + 404/429 자동 스킵 탐색</p>
+      <div class="row" style="margin-bottom:9px">
+        <input id="kInp" class="inp" type="${showKey?'text':'password'}" placeholder="AIza... 또는 AQ.... 키 입력" value="${esc(S.apiKey)}" style="flex:1" autocomplete="off">
+        <button type="button" class="btn bo sm" id="bVis">${showKey?'숨김':'보기'}</button>
+      </div>
+      <div class="row">
+        <button type="button" class="btn bp sm" id="bSvK" ${apiBusy?'disabled':''}>저장</button>
+        <button type="button" class="btn bg sm" id="bTsK" ${apiBusy?'disabled':''}>${apiBusy?'⏳ 탐색 중...':'🔌 연결 테스트 & 모델 자동감지'}</button>
+        <button type="button" class="btn bo sm" id="bDlK" ${apiBusy?'disabled':''}>삭제</button>
+      </div>
+      ${(apiBusy||apiLogs.length)?`<div id="dCon" class="dcon">${apiLogs.map(l=>`<div class="ln ${esc(l.tp)}">${esc(l.tx)}</div>`).join('')}</div>`:''}
+      ${apiRes?`<div class="dal ${apiRes.ok?'ok':'err'}">${apiRes.ok?`✅ <strong>연결 성공!</strong> 모델: <code>${esc(apiRes.md)}</code> (${esc(apiRes.m)}, 후보 ${apiRes.cnt}종)`:`❌ <strong>연결 실패 (HTTP ${apiRes.st})</strong><br>${esc(apiRes.ko)}<br><span style="font-size:11px;opacity:.85">원문: ${esc(apiRes.raw)}</span>`}</div>`:''}
+      <div class="mbox">
+        <div style="font-size:12px;font-weight:800;color:var(--sub)">🎛️ 모델 선택 & 수동 지정 (인증: ${esc(S.apiAuthMode)})</div>
+        <select id="mSel" class="sel">${mOpts.map(m=>`<option value="${esc(m)}" ${m===S.apiModel?'selected':''}>${esc(m)}${m==='gemini-2.5-flash'?' (구형 주의)':''}</option>`).join('')}</select>
+        <div class="row"><input id="mMan" class="inp" type="text" placeholder="직접 모델명 (예: gemini-3-flash-preview)" style="flex:1;font-size:12.5px;padding:8px 10px"><button type="button" class="btn bs sm" id="bMan">적용</button></div>
+      </div>
+    </div>
+
+    <div class="card" style="border-color:var(--pri)">
+      <h3 class="ctit">📱 GitHub Pages 완전 오프라인 PWA (2파일 내보내기)</h3>
+      <p class="csub">아래 2개 파일을 받아 Public 저장소의 <code>index.html</code>과 <code>sw.js</code>에 덮어쓰기 올리세요. (API 키 미포함)</p>
+      <div class="g2"><button type="button" class="btn bp" id="bDlI">⬇️ index.html 다운로드</button><button type="button" class="btn bu" id="bDlS">⬇️ sw.js 다운로드</button></div>
+    </div>
+
+    <div class="card">
+      <h3 class="ctit">💾 오프라인 DB · 백업 관리</h3>
+      <p class="csub">IndexedDB v2 · AI 문제 ${aiQ.length}제 · AI 반사카드 ${aiR.length}장 · 회차 ${S.mockRounds.length}개 · 청크 ${S.savedChunks.length}개</p>
+      <div class="row" style="margin-bottom:9px">
+        <button type="button" class="btn bs sm" id="bExp">📤 JSON 전체 백업</button>
+        <button type="button" class="btn bg sm" id="bImp">📥 JSON 불러오기</button>
+        <input type="file" id="fImp" accept=".json" class="hidden">
+      </div>
+      <div class="row">
+        <button type="button" class="btn bo sm" id="bClQ">🧹 완료 AI 문제 정리</button>
+        <button type="button" class="btn bo sm" id="bClR" style="color:var(--pur)">${armClrR?'⚠️ 재클릭 시 AI 반사카드 삭제':`🧹 AI 반사카드 정리 (${aiR.length})`}</button>
+        <button type="button" class="btn bo sm" id="bRst" style="color:var(--red)">${armReset?'⚠️ 재클릭 시 학습 기록 초기화':'🗑️ 학습 기록 초기화'}</button>
+      </div>
+    </div>`;
+
+  const dc=document.getElementById('dCon');if(dc)dc.scrollTop=dc.scrollHeight;
+  root.querySelectorAll('[data-fc]').forEach(b=>b.onclick=()=>{fCat=b.dataset.fc;render();});
+  document.getElementById('tgAu').onclick=()=>{S.aiSecondCheck=!S.aiSecondCheck;saveS();render();};
+  root.querySelectorAll('[data-fg]').forEach(b=>b.onclick=()=>runQFactory(fCat,+b.dataset.fg,false));
+  document.getElementById('bVis').onclick=()=>{showKey=!showKey;render();};
+  document.getElementById('bSvK').onclick=async()=>{S.apiKey=document.getElementById('kInp').value.trim();await saveS();toast('API 키 저장 완료! 연결 테스트를 눌러주세요.');render();};
+  document.getElementById('bDlK').onclick=async()=>{S.apiKey='';apiRes=null;apiLogs=[];await saveS();toast('API 키 삭제됨');render();};
+  document.getElementById('bTsK').onclick=()=>testApi(document.getElementById('kInp').value.trim(),false);
+  document.getElementById('mSel').onchange=async e=>{S.apiModel=e.target.value;await saveS();toast(`모델 변경: ${S.apiModel}`);render();};
+  document.getElementById('bMan').onclick=async()=>{const m=document.getElementById('mMan').value.trim().replace(/^models\//,'');if(!m)return;S.apiModel=m;if(!S.availableModels.includes(m))S.availableModels.unshift(m);await saveS();toast(`수동 모델 적용: ${m}`);render();};
+  document.getElementById('bDlI').onclick=dlIndex;
+  document.getElementById('bDlS').onclick=dlSw;
+
+  document.getElementById('bExp').onclick=()=>{
+    dlFile(`toeic-p5-v103-backup-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify({version:'10.3',exportedAt:new Date().toISOString(),state:{...S,apiKey:''},aiQuestions:aiQ,aiReflexCards:aiR},null,2),'application/json');
+    toast('API 키 제외 전체 백업 완료!');
+  };
+  document.getElementById('bImp').onclick=()=>document.getElementById('fImp').click();
+  document.getElementById('fImp').onchange=async e=>{
+    const f=e.target.files?.[0];if(!f)return;
+    try{
+      const p=JSON.parse(await f.text());let aq=0,ar=0;
+      if(p&&typeof p==='object'&&!Array.isArray(p)&&p.state){
+        const kk=S.apiKey,km=S.apiModel,ka=S.apiAuthMode;
+        S={...DEF_STATE,...p.state,apiKey:p.state.apiKey||kk,apiModel:(p.state.apiModel&&p.state.apiModel!=='gemini-2.5-flash')?p.state.apiModel:km,apiAuthMode:p.state.apiAuthMode||ka,migratedV10:true};
+        ensureRound1();await saveS();
+      }
+      const qs=Array.isArray(p)?p:(p.aiQuestions||p.questions||[]);
+      for(const q of qs){const cl=normAIQ(q);if(cl&&!aiQ.some(x=>x.id===cl.id||x.sentence.toLowerCase()===cl.sentence.toLowerCase())){aiQ.push(cl);await idbPut('aiQuestions',cl);aq++;}}
+      const rs=p.aiReflexCards||[];const sp=new Set(allR().map(x=>x.prompt.toLowerCase().trim()));
+      for(const r of rs){const cl=normAIR(r);if(cl&&!sp.has(cl.prompt.toLowerCase().trim())){sp.add(cl.prompt.toLowerCase().trim());aiR.unshift(cl);await idbPut('aiReflexCards',cl);ar++;}}
+      toast(aq||ar?`✅ 문제 ${aq}제 · 반사카드 ${ar}장 병합 완료!`:'✅ 백업 복원 완료!');render();
+    }catch(_){toast('❌ 올바른 JSON 파일이 아닙니다.');}
+  };
+  document.getElementById('bClQ').onclick=async()=>{
+    const assigned=new Set();(S.mockRounds||[]).forEach(r=>(r.qIds||[]).forEach(id=>assigned.add(id)));
+    const rem=aiQ.filter(q=>!assigned.has(q.id)&&S.history[q.id]?.lastStatus==='fast');
+    if(!rem.length){toast('회차 미배정 + 20초 컷 완료된 AI 문제가 없습니다.');return;}
+    for(const q of rem)await idbDel('aiQuestions',q.id);
+    aiQ=aiQ.filter(q=>!rem.some(r=>r.id===q.id));toast(`🧹 완료 AI 문제 ${rem.length}제 정리됨`);render();
+  };
+  document.getElementById('bClR').onclick=async()=>{
+    if(!aiR.length){toast('삭제할 AI 반사카드가 없습니다.');return;}
+    if(!armClrR){armClrR=true;render();setTimeout(()=>{if(armClrR){armClrR=false;if(tab==='factory')render();}},3500);return;}
+    armClrR=false;const n=aiR.length;aiR=[];await idbClr('aiReflexCards');toast(`🧹 AI 반사카드 ${n}장 삭제됨`);render();
+  };
+  document.getElementById('bRst').onclick=async()=>{
+    if(!armReset){armReset=true;render();setTimeout(()=>{if(armReset){armReset=false;if(tab==='factory')render();}},3500);return;}
+    armReset=false;S.history={};S.timeLogs=[];S.trapCounts={};S.srsMap={};S.activeSession=null;S.roundScores={};
+    await saveS();toast('학습 기록·회차 성적이 초기화되었습니다. (API 키·AI 문제/카드 유지)');render();
+  };
+}
+
+// ===== 12. NAVIGATION, SHORTCUTS & BOOTSTRAP =====
+const updNav=()=>document.querySelectorAll('#bnav .nbtn').forEach(b=>b.classList.toggle('active',b.dataset.t===tab));
+function render(){
+  const r=document.getElementById('app');
+  if(tab==='quiz')renderQuizTab(r);else if(tab==='reflex')renderReflexTab(r);else if(tab==='srs')renderSrsTab(r);else if(tab==='diag')renderDiagTab(r);else renderFactoryTab(r);
+}
+
+document.querySelectorAll('#bnav .nbtn').forEach(b=>b.onclick=()=>{
+  const nx=b.dataset.t;
+  if(tab==='reflex'&&nx!=='reflex')stopRT();
+  if(tab==='quiz'&&nx!=='quiz'&&quiz&&!quiz.done){stopQT();saveSess();}
+  tab=nx;updNav();render();
+  if(tab==='quiz'&&quiz&&!quiz.done)initQ();
+  if(tab==='reflex'&&rf.on&&!rf.fb&&rf.idx<rf.cards.length)tickRf();
+  window.scrollTo(0,0);
+});
+document.getElementById('btnResP').onclick=()=>{paused=false;document.getElementById('pOv').classList.remove('show');};
+document.getElementById('btnTh').onclick=()=>{S.theme=S.theme==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',S.theme);document.getElementById('btnTh').textContent=S.theme==='dark'?'☀️':'🌙';saveS();};
+document.getElementById('btnFS').onclick=()=>{if(!document.fullscreenElement)document.documentElement.requestFullscreen?.().catch(()=>toast('홈 화면에 추가하면 전체화면 앱으로 열립니다.'));else document.exitFullscreen?.();};
+
+document.addEventListener('keydown',e=>{
+  if(e.target&&['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName))return;
+  if(e.key==='Escape'){closePop();return;}
+  if(tab==='quiz'&&quiz&&!quiz.done&&!paused){
+    if(['1','2','3','4'].includes(e.key))pickOpt(['A','B','C','D'][+e.key-1]);
+    else if(e.key==='h'||e.key==='H'){quiz.hints[quiz.idx]=true;unblur();render();}
+    else if(e.key===' '){if(quiz.bOn){e.preventDefault();unblur();}}
+    else if(e.key==='Enter'&&quiz.idx<quiz.qs.length-1){quiz.idx++;initQ();saveSess();render();}
+  }else if(tab==='reflex'&&rf.on&&rf.idx<rf.cards.length){
+    if(rf.fb&&(e.key==='Enter'||e.key===' ')){e.preventDefault();nextRfFb();}
+    else if(!rf.fb){if(e.key==='ArrowLeft')ansRf('L');else if(e.key==='ArrowRight')ansRf('R');}
+  }
+});
+
+async function init(){
+  setupPWA();await openDB();
+  const sv=await idbGet('kv','appState');if(sv)S={...DEF_STATE,...sv};
+  aiQ=await idbAll('aiQuestions');
+  aiR=(await idbAll('aiReflexCards')).map(c=>({...c,cat:normRCat(c.cat||c.group)}));
+  if(!S.apiKey){
+    try{const m=JSON.parse(localStorage.getItem('toeic_v10_meta')||'null');if(m?.apiKey){S.apiKey=m.apiKey;S.apiModel=m.apiModel||S.apiModel;S.apiAuthMode=m.apiAuthMode||'query';if(Array.isArray(m.availableModels))S.availableModels=m.availableModels;}}catch(_){}
+  }
+  let chg=false;
+  if(!S.apiModel||S.apiModel==='gemini-2.5-flash'){S.apiModel='gemini-flash-latest';chg=true;}
+  if(!Array.isArray(S.availableModels)||!S.availableModels.length)S.availableModels=[...REC_MODELS];
+  ensureRound1();
+  if(chg)await saveS();
+  document.documentElement.setAttribute('data-theme',S.theme||'light');
+  document.getElementById('btnTh').textContent=S.theme==='dark'?'☀️':'🌙';
+  updSrsBdg();render();
+}
+init();
+})();
+</script>
+
+</body></html>
